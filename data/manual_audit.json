@@ -1,0 +1,577 @@
+{
+ "annotator": "single annotator (P078 construction worker), disclosed",
+ "seed": 7802,
+ "pool_sizes": {
+  "truly_unresolved": 345,
+  "declared": 108,
+  "codeless": 69
+ },
+ "groups": {
+  "truly_unresolved": [
+   {
+    "name": "ms-toolsai/jupyter-renderers",
+    "rank": 26,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Notebook renderer bundle (plotly/vega outputs) with main+browser entry; no capabilities key at all, so renderers stay off in Restricted Mode despite being display code. Agree."
+   },
+   {
+    "name": "posit/shiny",
+    "rank": 52,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Shiny app runner for Python/R with chat participant and commands; actively maintained (Nov 2026) yet no declaration. Agree, genuine gap."
+   },
+   {
+    "name": "Codeium/windsurfPyright",
+    "rank": 60,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Pyright language server fork for Devin; spawns a language server process, no trust declaration. Agree."
+   },
+   {
+    "name": "cweijan/vscode-office",
+    "rank": 68,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Office viewer/WYSIWYG editor, main+browser, themes+grammars bundled; no capabilities. Agree; viewer use-case is exactly what Restricted Mode browsing wants."
+   },
+   {
+    "name": "Prisma/prisma-insider",
+    "rank": 83,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Prisma insider build, Dec 2026, language-model tools contributed; still no declaration. Agree."
+   },
+   {
+    "name": "aryansudhir/cognispec",
+    "rank": 89,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Small 0.1.0 cognitive-experiment tool, commands+configuration only; no declaration. Agree."
+   },
+   {
+    "name": "huijbzhou/githd",
+    "rank": 117,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Git history/blame viewer; reads repo history, no declaration. Agree, though read-only git inspection could plausibly be limited."
+   },
+   {
+    "name": "atlassian/atlascode",
+    "rank": 139,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Atlassian Jira/Bitbucket suite, Dec 2026 release, large vendor; no capabilities key. Agree, notable head gap."
+   },
+   {
+    "name": "tldraw-org/tldraw-vscode",
+    "rank": 193,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "tldraw custom editor, main+browser same bundle, released day before fetch; no declaration. Agree."
+   },
+   {
+    "name": "samuelcolvin/jinjahtml",
+    "rank": 288,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Better Jinja: mostly grammar/snippets but ships src/extension.js main, so code-bearing by frozen rule; no declaration. Agree per rule, borderline in spirit."
+   },
+   {
+    "name": "jeanp413/open-remote-wsl",
+    "rank": 503,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Open Remote WSL launcher; opening folders in WSL is trust-sensitive, absence of false/limited declaration is a real gap. Agree."
+   },
+   {
+    "name": "matt-rudge/auto-open-preview-panel",
+    "rank": 505,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Auto-open preview panel from 2021, configuration only plus main; stale and undeclared. Agree."
+   },
+   {
+    "name": "tooltitudeteam/tooltitude-pb",
+    "rank": 536,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Protobuf support with grammars/languages and main; no declaration. Agree."
+   },
+   {
+    "name": "sleistner/vscode-fileutils",
+    "rank": 955,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "File Utils (create/move/delete files) from 2023; file-mutating commands undeclared. Agree."
+   },
+   {
+    "name": "davidlday/languagetool-linter",
+    "rank": 1585,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "LanguageTool linter integration; no declaration. Agree."
+   },
+   {
+    "name": "imgildev/vscode-auto-barrel",
+    "rank": 1810,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Auto Barrel index-file generator; writes files, no declaration. Agree."
+   },
+   {
+    "name": "BroadcomMFD/opsrexx-language-support",
+    "rank": 2026,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Broadcom OPS/REXX support that can run commands on an OPS/MVS subsystem; contributes a capabilities key under contributes, not top-level untrustedWorkspaces. Agree, correctly not rescued."
+   },
+   {
+    "name": "deepakgupta191199/save-commands",
+    "rank": 2679,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Save-and-execute terminal commands extension; executing saved commands is precisely trust-sensitive, no declaration. Agree, strong case."
+   },
+   {
+    "name": "EddieDover/gdscript-formatter-linter",
+    "rank": 2723,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "GDScript formatter/linter, configuration+languages plus main; no declaration. Agree."
+   },
+   {
+    "name": "zstings/claude-code-zh-cn",
+    "rank": 3299,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Unofficial Chinese localisation pack for Claude Code but ships main and commands, so not a codeless language pack; no declaration. Agree per rule."
+   },
+   {
+    "name": "slevesque/vscode-3dviewer",
+    "rank": 3333,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "3D model viewer custom editor from 2021; no declaration. Agree."
+   },
+   {
+    "name": "pierre-payen/jira-quick-info",
+    "rank": 3406,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "JIRA status-bar info, small commands+configuration; no declaration. Agree."
+   },
+   {
+    "name": "AssetToolLabs/mesh-viewer-vscode",
+    "rank": 4167,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "3D mesh/Gaussian-splat viewer, Dec 2026; custom editor with main, no declaration. Agree."
+   },
+   {
+    "name": "simplicitesoftware/simplicite-vscode-tools",
+    "rank": 4344,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Simplicite low-code tools, browser-only entry (web_only) with taskDefinitions; no declaration. Agree, counted in web-only artefact."
+   },
+   {
+    "name": "Omlet/omlet-vscode-extension",
+    "rank": 4637,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Omlet component-usage analysis; no declaration. Agree."
+   },
+   {
+    "name": "genius257/autoit",
+    "rank": 5307,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "AutoIt syntax support but browser entry client/dist/main, so code-bearing web-only; grammar-heavy yet rule applies. Agree per frozen rule, flagged web-only."
+   },
+   {
+    "name": "jimeh/better-markdown-preview",
+    "rank": 6236,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Markdown preview with markdown-it plugins and preview scripts; script-bearing preview undeclared. Agree."
+   },
+   {
+    "name": "VladyslavVitko/ai-token-cost-tracker",
+    "rank": 6569,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "AI token/cost tracker with multi-provider LLM proxy; Dec 2026, no declaration. Agree."
+   },
+   {
+    "name": "chicoff/mapfile",
+    "rank": 9038,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Mapfile syntax colours; grammars/languages/snippets but main=extension.js present, so code-bearing. Agree per rule, near-codeless in spirit."
+   },
+   {
+    "name": "carlosperate/bbcmicrobit-micropython",
+    "rank": 9668,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "BBC micro:bit MicroPython flasher with extensionPack (serial monitor + LSP); flashing hardware, no declaration. Agree; pack artefact noted, not deducted."
+   },
+   {
+    "name": "sachinhg/knowledge-bank-mcp",
+    "rank": 10130,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Knowledge Bank MCP companion with automatic setup; no declaration. Agree."
+   },
+   {
+    "name": "paneherd/usage-meter",
+    "rank": 10305,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Codex/Claude usage meter reading local files only per description; still no true declaration that would let it run restricted. Agree."
+   },
+   {
+    "name": "riturajshakti/telegraph-rest-api-client",
+    "rank": 10917,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "REST/GraphQL API client with .env support; sending requests from workspace config is trust-relevant, undeclared. Agree."
+   },
+   {
+    "name": "Pascal-D/dogescript-vscode",
+    "rank": 11534,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "DogeScript language support, empty description, grammars+languages+main from 2024; no declaration. Agree."
+   },
+   {
+    "name": "tlgkccampbell/code-ca65",
+    "rank": 11814,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "ca65 assembler support with problemMatchers and taskDefinitions; tasks can run builds, undeclared. Agree."
+   },
+   {
+    "name": "ShiboDing/vibe-signal",
+    "rank": 12867,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Vibe Signal connecting AI agent to Apple Watch/iPhone; no declaration. Agree."
+   },
+   {
+    "name": "devcut/devcut-for-vscode",
+    "rank": 13474,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "DevCut sponsored status-bar line; monetised, no declaration. Agree."
+   },
+   {
+    "name": "catalystproject/catalyst-evidence-graph",
+    "rank": 14395,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Catalyst evidence graph MCP server provider for Copilot agent mode; no declaration. Agree."
+   },
+   {
+    "name": "AikidoSecurity/aikido-endpoint-test",
+    "rank": 14863,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Aikido endpoint test, explicitly an empty test extension listed in a malware database for endpoint testing; main present, no declaration. Agree per rule; artefact disclosed, not deducted."
+   },
+   {
+    "name": "vertexdata/adaptive-k-toolkit",
+    "rank": 14993,
+    "class": "truly_unresolved",
+    "verdict": "agree",
+    "manual_note": "Adaptive-K MoE cost/routing toolkit for LLM developers; no declaration. Agree."
+   }
+  ],
+  "declared": [
+   {
+    "name": "devsense/composer-php-vscode",
+    "rank": 8,
+    "class": "declared_true",
+    "verdict": "agree",
+    "manual_note": "Composer integration declares supported=true with localised description; debuggers/tasks present but author opted in fully. Agree declared_true."
+   },
+   {
+    "name": "Dart-Code/flutter",
+    "rank": 40,
+    "class": "declared_false",
+    "verdict": "agree",
+    "manual_note": "Flutter declares supported=false: debugger stays disabled until trust. Correctly counted as declared, not gap. Agree."
+   },
+   {
+    "name": "Google/geminicodeassist",
+    "rank": 47,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "Gemini Code Assist declares limited with six restrictedConfigurations including agent YOLO mode and endpoints. Exemplary declaration. Agree."
+   },
+   {
+    "name": "ms-vscode/js-debug",
+    "rank": 53,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "JS debugger declares limited with localised description. Agree."
+   },
+   {
+    "name": "ms-vscode/js-debug-companion",
+    "rank": 79,
+    "class": "declared_true",
+    "verdict": "agree",
+    "manual_note": "js-debug companion declares true, no contributes; remote-debugging helper opted in. Agree."
+   },
+   {
+    "name": "vscodevim/vim",
+    "rank": 84,
+    "class": "declared_true",
+    "verdict": "agree",
+    "manual_note": "Vim emulation declares true (main+browser). Agree; keymap editing is workspace-agnostic."
+   },
+   {
+    "name": "DavidAnson/vscode-markdownlint",
+    "rank": 87,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "markdownlint declares limited and explains JS for custom rules/plugins/config is blocked untrusted. Exemplary. Agree."
+   },
+   {
+    "name": "ecmel/vscode-html-css",
+    "rank": 138,
+    "class": "declared_false",
+    "verdict": "agree",
+    "manual_note": "HTML CSS Support declares false. Counted declared. Agree."
+   },
+   {
+    "name": "vscode/search-result",
+    "rank": 372,
+    "class": "declared_true",
+    "verdict": "agree",
+    "manual_note": "Built-in search-result language declares true with main+browser. Agree; vscode namespace artefact quantified separately."
+   },
+   {
+    "name": "ubugeeei/vize",
+    "rank": 447,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "Vize Vue language server declares limited, explains Vite config evaluation and restricts serverPath. Exemplary. Agree."
+   },
+   {
+    "name": "git-brain/git-brain",
+    "rank": 605,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "Git Brain declares limited, blocks interactive rebase because hooks may execute repo code. Agree, well-reasoned."
+   },
+   {
+    "name": "milleniumdawnmodteam/cwtools-md-edition",
+    "rank": 647,
+    "class": "declared_false",
+    "verdict": "agree",
+    "manual_note": "cwtools declares false with localised strings (displayName unresolved in manifest). Agree declared_false."
+   },
+   {
+    "name": "luma/jupyter",
+    "rank": 840,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "Old luma Jupyter (2022) declares limited: cell execution unsupported untrusted; also ships extensionPack. Agree."
+   },
+   {
+    "name": "the0807/git-graph-plus",
+    "rank": 1907,
+    "class": "declared_false",
+    "verdict": "agree",
+    "manual_note": "Git Graph Plus declares false and explains git hooks/config command execution. Agree, model false declaration."
+   },
+   {
+    "name": "champrep/champrep-ai",
+    "rank": 3470,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "Eve AI agent declares limited: chat allowed, file read/edit blocked untrusted, four restricted configurations. Agree."
+   },
+   {
+    "name": "RobinBakshi/agentdeck",
+    "rank": 7412,
+    "class": "declared_true",
+    "verdict": "agree",
+    "manual_note": "Pulsar agent remote declares true claiming it never runs project code, only relays. Agree as declaration; claim itself not audited."
+   },
+   {
+    "name": "VKrishna04/dev-prune",
+    "rank": 11082,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "dev-prune declares limited: schema validation everywhere, CLI-spawning commands gated. Agree."
+   },
+   {
+    "name": "frunoob/ankimini",
+    "rank": 11918,
+    "class": "declared_true",
+    "verdict": "agree",
+    "manual_note": "Anki Mini declares true with short justification. Agree."
+   },
+   {
+    "name": "studiohaze/lispex",
+    "rank": 13947,
+    "class": "declared_false",
+    "verdict": "agree",
+    "manual_note": "Lispex declares false with no description. Still a valid explicit declaration. Agree."
+   },
+   {
+    "name": "kftcda/rigswig",
+    "rank": 14620,
+    "class": "declared_limited",
+    "verdict": "agree",
+    "manual_note": "rigswig declares limited restricting executablePath to user settings. Agree, precisely the restrictedConfigurations pattern."
+   }
+  ],
+  "codeless": [
+   {
+    "name": "EricSia/pythonsnippets3",
+    "rank": 23,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Python snippets only, no entry point. Correctly codeless; snippets need no trust declaration."
+   },
+   {
+    "name": "MS-CEINTL/vscode-language-pack-ja",
+    "rank": 94,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Japanese language pack, localizations only. Codeless, correct."
+   },
+   {
+    "name": "MS-CEINTL/vscode-language-pack-ko",
+    "rank": 180,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Korean language pack, localizations only. Codeless, correct."
+   },
+   {
+    "name": "ms-vscode/cpptools-themes",
+    "rank": 218,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "C/C++ UI themes only, contributes themes and nothing else; no entry point, correctly codeless."
+   },
+   {
+    "name": "vscode/make",
+    "rank": 295,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Built-in Make language basics: grammars+languages, no main. Codeless, correct; vscode-namespace built-in artefact."
+   },
+   {
+    "name": "REditorSupport/r-syntax",
+    "rank": 310,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "R syntax highlighting: grammars+languages only. Codeless, correct."
+   },
+   {
+    "name": "bpruitt-goddard/mermaid-markdown-syntax-highlighting",
+    "rank": 373,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Mermaid markdown syntax highlighting: grammars only. Codeless, correct."
+   },
+   {
+    "name": "deemp/purs-keybindings",
+    "rank": 423,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "PureScript keybindings only. Codeless, correct."
+   },
+   {
+    "name": "KylinIdeTeam/kylin-cpp-pack",
+    "rank": 429,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Kylin C/C++ extension pack: pack of clangd/cmake/debug, no own code. Codeless extensionPack-only, quantified not deducted."
+   },
+   {
+    "name": "uni-helper/uni-app-schemas-vscode",
+    "rank": 850,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "uni-app JSON schemas: jsonValidation only. Codeless, correct."
+   },
+   {
+    "name": "arcanepolaris/arcanedev",
+    "rank": 929,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "arcanedev note-taking extension pack, six packed extensions, no own entry. Codeless pack-only."
+   },
+   {
+    "name": "mubaidr/vuejs-extension-pack",
+    "rank": 1489,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Vue.js extension pack from 2021, pack-only. Codeless, correct."
+   },
+   {
+    "name": "antfu/theme-vitesse",
+    "rank": 2446,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Vitesse colour theme only, single themes contribution; no entry point, correctly codeless."
+   },
+   {
+    "name": "dsrkafuu/vscode-theme-aofuji",
+    "rank": 3962,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Aofuji light themes, released day of fetch. Codeless, correct."
+   },
+   {
+    "name": "Priyaank/ether-theme",
+    "rank": 4983,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Ether themes+snippets+grammars, no entry point despite large bundle. Codeless, correct."
+   },
+   {
+    "name": "salesforce/mule-dx-agentforce-extension-pack",
+    "rank": 7182,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "MuleSoft Agentforce extension pack, pack-only. Codeless, correct."
+   },
+   {
+    "name": "baran-wang/vscode-theme-jetbrains-new-ui",
+    "rank": 8237,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "JetBrains-style UI theme (icon/product-icon themes). Codeless, correct."
+   },
+   {
+    "name": "olegease/son-dark-eight",
+    "rank": 9671,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "son-dark-eight colour theme. Codeless, correct."
+   },
+   {
+    "name": "explodingcamera/1am",
+    "rank": 10844,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "1am theme with empty description. Codeless, correct."
+   },
+   {
+    "name": "dang-w/theme-amber-schematic",
+    "rank": 11352,
+    "class": "codeless",
+    "verdict": "agree",
+    "manual_note": "Amber Schematic theme. Codeless, correct."
+   }
+  ]
+ }
+}

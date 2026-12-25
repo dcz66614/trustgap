@@ -1,0 +1,741 @@
+{
+ "project": "P078 TrustGap",
+ "generated_at": "2026-12-24T15:53:45.700356+00:00",
+ "frame": {
+  "source": "ecosyste.ms packages API, registry open-vsx.org, sort=downloads&order=desc",
+  "fetched_at": "2026-12-24T15:23:16.072273+00:00",
+  "frame_size": 15000,
+  "duplicates_case_insensitive": 0,
+  "downloads_monotone_nonincreasing": false,
+  "per_page": 1000
+ },
+ "sample": {
+  "n": 550,
+  "seed": 20261224,
+  "design": "census ranks 1-100 + 150 random from each of 101-1000, 1001-5000, 5001-15000"
+ },
+ "pilot": {
+  "n": 48,
+  "seed": 7801,
+  "counts": {
+   "declared_limited": 7,
+   "truly_unresolved": 28,
+   "codeless": 9,
+   "declared_true": 3,
+   "declared_false": 1
+  },
+  "strata": {
+   "S1": {
+    "counts": {
+     "declared_limited": 3,
+     "truly_unresolved": 8,
+     "codeless": 1
+    },
+    "headline_k": 8,
+    "headline_n": 11,
+    "headline_pct": 72.7
+   },
+   "S2": {
+    "counts": {
+     "declared_true": 2,
+     "codeless": 5,
+     "declared_limited": 2,
+     "declared_false": 1,
+     "truly_unresolved": 2
+    },
+    "headline_k": 2,
+    "headline_n": 7,
+    "headline_pct": 28.6
+   },
+   "S3": {
+    "counts": {
+     "truly_unresolved": 10,
+     "declared_limited": 2
+    },
+    "headline_k": 10,
+    "headline_n": 12,
+    "headline_pct": 83.3
+   },
+   "S4": {
+    "counts": {
+     "codeless": 3,
+     "truly_unresolved": 8,
+     "declared_true": 1
+    },
+    "headline_k": 8,
+    "headline_n": 9,
+    "headline_pct": 88.9
+   }
+  },
+  "non_degenerate": true
+ },
+ "headline_truly_unresolved": {
+  "pct": 87.0,
+  "ci95": [
+   82.9,
+   91.1
+  ],
+  "se_pct_points": 2.11,
+  "definition": "frame-weighted truly_unresolved among code-bearing, non-deprecated, successfully fetched extensions"
+ },
+ "declared_any_among_code_bearing": {
+  "pct": 13.0,
+  "ci95": [
+   8.9,
+   17.1
+  ],
+  "se_pct_points": 2.11
+ },
+ "composition_frame_weighted": {
+  "declared_true": {
+   "pct": 3.6,
+   "ci95": [
+    1.5,
+    5.6
+   ],
+   "se_pct_points": 1.04,
+   "sample_n": 35
+  },
+  "declared_limited": {
+   "pct": 4.6,
+   "ci95": [
+    2.2,
+    6.9
+   ],
+   "se_pct_points": 1.21,
+   "sample_n": 43
+  },
+  "declared_false": {
+   "pct": 2.7,
+   "ci95": [
+    0.9,
+    4.6
+   ],
+   "se_pct_points": 0.93,
+   "sample_n": 30
+  },
+  "truly_unresolved": {
+   "pct": 72.7,
+   "ci95": [
+    67.7,
+    77.7
+   ],
+   "se_pct_points": 2.56,
+   "sample_n": 345
+  },
+  "codeless": {
+   "pct": 11.5,
+   "ci95": [
+    7.9,
+    15.1
+   ],
+   "se_pct_points": 1.82,
+   "sample_n": 69
+  },
+  "deprecated": {
+   "pct": 1.3,
+   "ci95": [
+    0.0,
+    2.5
+   ],
+   "se_pct_points": 0.65,
+   "sample_n": 8
+  },
+  "fetch_error": {
+   "pct": 3.6,
+   "ci95": [
+    1.6,
+    5.7
+   ],
+   "se_pct_points": 1.07,
+   "sample_n": 20
+  }
+ },
+ "strata": {
+  "S1": {
+   "ranks": [
+    1,
+    100
+   ],
+   "N": 100,
+   "n": 100,
+   "counts": {
+    "declared_true": 12,
+    "declared_limited": 20,
+    "declared_false": 15,
+    "truly_unresolved": 47,
+    "codeless": 6,
+    "deprecated": 0,
+    "fetch_error": 0
+   },
+   "headline": {
+    "k": 47,
+    "n": 94,
+    "pct": 50.0,
+    "ci95": null,
+    "census": true
+   },
+   "codeless_share": {
+    "k": 6,
+    "n": 100,
+    "pct": 6.0,
+    "ci95": null,
+    "census": true
+   }
+  },
+  "S2": {
+   "ranks": [
+    101,
+    1000
+   ],
+   "N": 900,
+   "n": 150,
+   "counts": {
+    "declared_true": 14,
+    "declared_limited": 11,
+    "declared_false": 8,
+    "truly_unresolved": 74,
+    "codeless": 29,
+    "deprecated": 5,
+    "fetch_error": 9
+   },
+   "headline": {
+    "k": 74,
+    "n": 107,
+    "pct": 69.2,
+    "ci95": [
+     60.9,
+     77.4
+    ],
+    "census": false
+   },
+   "codeless_share": {
+    "k": 29,
+    "n": 150,
+    "pct": 19.3,
+    "ci95": [
+     13.5,
+     25.1
+    ],
+    "census": false
+   }
+  },
+  "S3": {
+   "ranks": [
+    1001,
+    5000
+   ],
+   "N": 4000,
+   "n": 150,
+   "counts": {
+    "declared_true": 4,
+    "declared_limited": 5,
+    "declared_false": 3,
+    "truly_unresolved": 113,
+    "codeless": 18,
+    "deprecated": 1,
+    "fetch_error": 6
+   },
+   "headline": {
+    "k": 113,
+    "n": 125,
+    "pct": 90.4,
+    "ci95": [
+     85.3,
+     95.5
+    ],
+    "census": false
+   },
+   "codeless_share": {
+    "k": 18,
+    "n": 150,
+    "pct": 12.0,
+    "ci95": [
+     6.9,
+     17.1
+    ],
+    "census": false
+   }
+  },
+  "S4": {
+   "ranks": [
+    5001,
+    15000
+   ],
+   "N": 10000,
+   "n": 150,
+   "counts": {
+    "declared_true": 5,
+    "declared_limited": 7,
+    "declared_false": 4,
+    "truly_unresolved": 111,
+    "codeless": 16,
+    "deprecated": 2,
+    "fetch_error": 5
+   },
+   "headline": {
+    "k": 111,
+    "n": 127,
+    "pct": 87.4,
+    "ci95": [
+     81.6,
+     93.2
+    ],
+    "census": false
+   },
+   "codeless_share": {
+    "k": 16,
+    "n": 150,
+    "pct": 10.7,
+    "ci95": [
+     5.7,
+     15.6
+    ],
+    "census": false
+   }
+  }
+ },
+ "artefacts": {
+  "extension_pack_only_share_all": {
+   "pct": 1.1,
+   "ci95": [
+    0.0,
+    2.1
+   ],
+   "se_pct_points": 0.54
+  },
+  "extension_pack_share_truly": {
+   "pct": 0.8,
+   "ci95": [
+    0.0,
+    2.0
+   ],
+   "se_pct_points": 0.61
+  },
+  "web_only_share_truly": {
+   "pct": 0.9,
+   "ci95": [
+    0.0,
+    2.1
+   ],
+   "se_pct_points": 0.65
+  },
+  "invalid_declaration_share_truly": {
+   "pct": 0.2,
+   "ci95": [
+    0.0,
+    0.7
+   ],
+   "se_pct_points": 0.24
+  },
+  "vscode_namespace_share_all": {
+   "pct": 0.6,
+   "ci95": [
+    0.3,
+    0.8
+   ],
+   "se_pct_points": 0.13
+  },
+  "vscode_namespace_share_codeless": {
+   "pct": 3.1,
+   "ci95": [
+    1.1,
+    5.1
+   ],
+   "se_pct_points": 1.03
+  },
+  "pre_release_latest_share_all": {
+   "pct": 1.2,
+   "ci95": [
+    0.2,
+    2.3
+   ],
+   "se_pct_points": 0.53
+  },
+  "non_universal_latest_share_all": {
+   "pct": 4.6,
+   "ci95": [
+    2.3,
+    6.8
+   ],
+   "se_pct_points": 1.14
+  },
+  "trusted_publishing_share_all": {
+   "pct": 1.8,
+   "ci95": [
+    0.4,
+    3.3
+   ],
+   "se_pct_points": 0.72
+  }
+ },
+ "publisher_concentration_sample": {
+  "distinct_publishers_in_sample": 467,
+  "top_publishers_sample_n": [
+   [
+    "vscode",
+    14
+   ],
+   [
+    "ms-vscode",
+    11
+   ],
+   [
+    "vscjava",
+    6
+   ],
+   [
+    "redhat",
+    5
+   ],
+   [
+    "ms-toolsai",
+    5
+   ],
+   [
+    "ms-ceintl",
+    5
+   ],
+   [
+    "ms-python",
+    4
+   ],
+   [
+    "devsense",
+    4
+   ],
+   [
+    "broadcommfd",
+    4
+   ],
+   [
+    "google",
+    3
+   ]
+  ],
+  "top_publishers_truly_sample_n": [
+   [
+    "broadcommfd",
+    4
+   ],
+   [
+    "vscjava",
+    3
+   ],
+   [
+    "ms-toolsai",
+    3
+   ],
+   [
+    "ms-vscode",
+    3
+   ],
+   [
+    "ms-python",
+    2
+   ],
+   [
+    "amazonwebservices",
+    2
+   ],
+   [
+    "aryansudhir",
+    2
+   ],
+   [
+    "cweijan",
+    2
+   ],
+   [
+    "prisma",
+    2
+   ],
+   [
+    "google",
+    2
+   ]
+  ]
+ },
+ "latest_version_age": {
+  "all": {
+   "n": 530,
+   "median_days": 123.0,
+   "p25_days": 20,
+   "p75_days": 460,
+   "share_over_2y_pct": 18.1
+  },
+  "truly_unresolved": {
+   "n": 345,
+   "median_days": 122,
+   "p25_days": 31,
+   "p75_days": 326,
+   "share_over_2y_pct": 13.3
+  },
+  "declared": {
+   "n": 108,
+   "median_days": 20.0,
+   "p25_days": 6,
+   "p75_days": 163,
+   "share_over_2y_pct": 8.3
+  }
+ },
+ "downloads_reconciliation": {
+  "n": 530,
+  "median_ratio_openvsx_over_frame": 1.0083,
+  "p5_ratio": 1.0002,
+  "p95_ratio": 1.0713,
+  "share_within_5pct": 92.3,
+  "share_within_25pct": 99.8
+ },
+ "fetch_errors": [
+  {
+   "rank": 104,
+   "name": "seanwu/vscode-qt-for-python",
+   "error": "HTTP 404 for https://open-vsx.org/api/seanwu/vscode-qt-for-python",
+   "status": 404
+  },
+  {
+   "rank": 146,
+   "name": "PrimaFuture/open-php-html-js-in-browser",
+   "error": "HTTP 404 for https://open-vsx.org/api/PrimaFuture/open-php-html-js-in-browser",
+   "status": 404
+  },
+  {
+   "rank": 219,
+   "name": "shenjiaolong/vue-helper",
+   "error": "HTTP 404 for https://open-vsx.org/api/shenjiaolong/vue-helper",
+   "status": 404
+  },
+  {
+   "rank": 471,
+   "name": "loczek/next-js-ts-snippets",
+   "error": "HTTP 404 for https://open-vsx.org/api/loczek/next-js-ts-snippets",
+   "status": 404
+  },
+  {
+   "rank": 740,
+   "name": "Equinusocio/vsc-community-material-theme",
+   "error": "HTTP 404 for https://open-vsx.org/api/Equinusocio/vsc-community-material-theme",
+   "status": 404
+  },
+  {
+   "rank": 858,
+   "name": "dcloud-ide/hbuilderx-language-services",
+   "error": "HTTP 404 for https://open-vsx.org/api/dcloud-ide/hbuilderx-language-services",
+   "status": 404
+  },
+  {
+   "rank": 891,
+   "name": "hendiaome/json-viewer-for-debug",
+   "error": "HTTP 404 for https://open-vsx.org/api/hendiaome/json-viewer-for-debug",
+   "status": 404
+  },
+  {
+   "rank": 983,
+   "name": "bioinfo/markitdown-vscode",
+   "error": "HTTP 404 for https://open-vsx.org/api/bioinfo/markitdown-vscode",
+   "status": 404
+  },
+  {
+   "rank": 1000,
+   "name": "ripple-ts/ripple-ts-vscode-plugin",
+   "error": "HTTP 404 for https://open-vsx.org/api/ripple-ts/ripple-ts-vscode-plugin",
+   "status": 404
+  },
+  {
+   "rank": 1867,
+   "name": "redcapcollective/vscode-quarkus-elite-suite",
+   "error": "HTTP 404 for https://open-vsx.org/api/redcapcollective/vscode-quarkus-elite-suite",
+   "status": 404
+  },
+  {
+   "rank": 2315,
+   "name": "studio-velte-distributor/pro-svelte-extension",
+   "error": "HTTP 404 for https://open-vsx.org/api/studio-velte-distributor/pro-svelte-extension",
+   "status": 404
+  },
+  {
+   "rank": 2618,
+   "name": "webgrip/unfold",
+   "error": "HTTP 404 for https://open-vsx.org/api/webgrip/unfold",
+   "status": 404
+  },
+  {
+   "rank": 2984,
+   "name": "KylinIdeTeam/debug",
+   "error": "HTTP 404 for https://open-vsx.org/api/KylinIdeTeam/debug",
+   "status": 404
+  },
+  {
+   "rank": 3847,
+   "name": "cweijan/openai-chat",
+   "error": "HTTP 404 for https://open-vsx.org/api/cweijan/openai-chat",
+   "status": 404
+  },
+  {
+   "rank": 4209,
+   "name": "DivyanshuAgrawal/competitive-programming-helper",
+   "error": "HTTP 404 for https://open-vsx.org/api/DivyanshuAgrawal/competitive-programming-helper",
+   "status": 404
+  },
+  {
+   "rank": 7512,
+   "name": "pruzenko/superdesign-auto-craft",
+   "error": "HTTP 404 for https://open-vsx.org/api/pruzenko/superdesign-auto-craft",
+   "status": 404
+  },
+  {
+   "rank": 8594,
+   "name": "golproductions/gol-check",
+   "error": "HTTP 404 for https://open-vsx.org/api/golproductions/gol-check",
+   "status": 404
+  },
+  {
+   "rank": 10857,
+   "name": "mkdesilva/kiro-dark-theme",
+   "error": "HTTP 404 for https://open-vsx.org/api/mkdesilva/kiro-dark-theme",
+   "status": 404
+  },
+  {
+   "rank": 11379,
+   "name": "gh555/Rich-Note",
+   "error": "HTTP 404 for https://open-vsx.org/api/gh555/Rich-Note",
+   "status": 404
+  },
+  {
+   "rank": 14337,
+   "name": "pbstar/cc-enhancer",
+   "error": "HTTP 404 for https://open-vsx.org/api/pbstar/cc-enhancer",
+   "status": 404
+  }
+ ],
+ "decomposition": {
+  "vscode_namespace_by_stratum_class": {
+   "S2/declared_true": 5,
+   "S2/codeless": 9
+  },
+  "codeless_with_declaration_sample_n": 0,
+  "invalid_declaration_cases": [
+   {
+    "rank": 3867,
+    "name": "BroadcomMFD/hbjs",
+    "supported_raw": "always"
+   }
+  ],
+  "fetch_error_statuses": {
+   "404": 20
+  },
+  "deprecated_code_bearing_sample_n": 7
+ },
+ "sensitivity": {
+  "base": {
+   "pct": 87.0,
+   "ci95": [
+    82.9,
+    91.1
+   ],
+   "se_pct_points": 2.11,
+   "denominator_sample_n": 453,
+   "removed_sample_n": 0
+  },
+  "exclude_pre_release_latest": {
+   "pct": 87.2,
+   "ci95": [
+    83.0,
+    91.3
+   ],
+   "se_pct_points": 2.13,
+   "denominator_sample_n": 426,
+   "removed_sample_n": 27
+  },
+  "exclude_non_universal_latest": {
+   "pct": 87.0,
+   "ci95": [
+    82.8,
+    91.3
+   ],
+   "se_pct_points": 2.15,
+   "denominator_sample_n": 416,
+   "removed_sample_n": 37
+  },
+  "exclude_invalid_declaration": {
+   "pct": 87.0,
+   "ci95": [
+    82.8,
+    91.1
+   ],
+   "se_pct_points": 2.11,
+   "denominator_sample_n": 452,
+   "removed_sample_n": 1
+  },
+  "exclude_extension_pack": {
+   "pct": 87.2,
+   "ci95": [
+    83.0,
+    91.3
+   ],
+   "se_pct_points": 2.12,
+   "denominator_sample_n": 441,
+   "removed_sample_n": 12
+  },
+  "exclude_web_only": {
+   "pct": 86.9,
+   "ci95": [
+    82.7,
+    91.0
+   ],
+   "se_pct_points": 2.12,
+   "denominator_sample_n": 451,
+   "removed_sample_n": 2
+  },
+  "exclude_vscode_namespace": {
+   "pct": 87.2,
+   "ci95": [
+    83.1,
+    91.3
+   ],
+   "se_pct_points": 2.11,
+   "denominator_sample_n": 448,
+   "removed_sample_n": 5
+  },
+  "exclude_stale_latest_over_2y": {
+   "pct": 86.1,
+   "ci95": [
+    81.5,
+    90.7
+   ],
+   "se_pct_points": 2.33,
+   "denominator_sample_n": 398,
+   "removed_sample_n": 55
+  },
+  "outside_denominator_sample_counts": {
+   "codeless": 69,
+   "fetch_error": 20,
+   "deprecated": 8
+  }
+ },
+ "audit": {
+  "seed": 7802,
+  "annotator": "single",
+  "pool_sizes": {
+   "truly_unresolved": 345,
+   "declared": 108,
+   "codeless": 69
+  },
+  "groups": {
+   "truly_unresolved": {
+    "n": 40,
+    "agree": 40
+   },
+   "declared": {
+    "n": 20,
+    "agree": 20
+   },
+   "codeless": {
+    "n": 20,
+    "agree": 20
+   }
+  },
+  "notes_file": "data/manual_audit.json"
+ }
+}

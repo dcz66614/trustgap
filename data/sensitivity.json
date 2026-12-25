@@ -1,0 +1,87 @@
+{
+ "base": {
+  "pct": 87.0,
+  "ci95": [
+   82.9,
+   91.1
+  ],
+  "se_pct_points": 2.11,
+  "denominator_sample_n": 453,
+  "removed_sample_n": 0
+ },
+ "exclude_pre_release_latest": {
+  "pct": 87.2,
+  "ci95": [
+   83.0,
+   91.3
+  ],
+  "se_pct_points": 2.13,
+  "denominator_sample_n": 426,
+  "removed_sample_n": 27
+ },
+ "exclude_non_universal_latest": {
+  "pct": 87.0,
+  "ci95": [
+   82.8,
+   91.3
+  ],
+  "se_pct_points": 2.15,
+  "denominator_sample_n": 416,
+  "removed_sample_n": 37
+ },
+ "exclude_invalid_declaration": {
+  "pct": 87.0,
+  "ci95": [
+   82.8,
+   91.1
+  ],
+  "se_pct_points": 2.11,
+  "denominator_sample_n": 452,
+  "removed_sample_n": 1
+ },
+ "exclude_extension_pack": {
+  "pct": 87.2,
+  "ci95": [
+   83.0,
+   91.3
+  ],
+  "se_pct_points": 2.12,
+  "denominator_sample_n": 441,
+  "removed_sample_n": 12
+ },
+ "exclude_web_only": {
+  "pct": 86.9,
+  "ci95": [
+   82.7,
+   91.0
+  ],
+  "se_pct_points": 2.12,
+  "denominator_sample_n": 451,
+  "removed_sample_n": 2
+ },
+ "exclude_vscode_namespace": {
+  "pct": 87.2,
+  "ci95": [
+   83.1,
+   91.3
+  ],
+  "se_pct_points": 2.11,
+  "denominator_sample_n": 448,
+  "removed_sample_n": 5
+ },
+ "exclude_stale_latest_over_2y": {
+  "pct": 86.1,
+  "ci95": [
+   81.5,
+   90.7
+  ],
+  "se_pct_points": 2.33,
+  "denominator_sample_n": 398,
+  "removed_sample_n": 55
+ },
+ "outside_denominator_sample_counts": {
+  "codeless": 69,
+  "fetch_error": 20,
+  "deprecated": 8
+ }
+}

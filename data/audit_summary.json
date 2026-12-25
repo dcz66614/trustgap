@@ -1,0 +1,24 @@
+{
+ "seed": 7802,
+ "annotator": "single",
+ "pool_sizes": {
+  "truly_unresolved": 345,
+  "declared": 108,
+  "codeless": 69
+ },
+ "groups": {
+  "truly_unresolved": {
+   "n": 40,
+   "agree": 40
+  },
+  "declared": {
+   "n": 20,
+   "agree": 20
+  },
+  "codeless": {
+   "n": 20,
+   "agree": 20
+  }
+ },
+ "notes_file": "data/manual_audit.json"
+}

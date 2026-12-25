@@ -1,0 +1,3307 @@
+{
+ "mode": "main",
+ "seed": 20261224,
+ "n": 550,
+ "sample": [
+  {
+   "stratum": "S1",
+   "rank": 1,
+   "name": "meta/pyrefly",
+   "frame_downloads": 100307950
+  },
+  {
+   "stratum": "S1",
+   "rank": 2,
+   "name": "Anthropic/claude-code",
+   "frame_downloads": 72506610
+  },
+  {
+   "stratum": "S1",
+   "rank": 3,
+   "name": "ms-python/python",
+   "frame_downloads": 68159537
+  },
+  {
+   "stratum": "S1",
+   "rank": 4,
+   "name": "ms-python/debugpy",
+   "frame_downloads": 65118970
+  },
+  {
+   "stratum": "S1",
+   "rank": 5,
+   "name": "redhat/java",
+   "frame_downloads": 49874535
+  },
+  {
+   "stratum": "S1",
+   "rank": 6,
+   "name": "ms-python/vscode-python-envs",
+   "frame_downloads": 48907635
+  },
+  {
+   "stratum": "S1",
+   "rank": 7,
+   "name": "devsense/profiler-php-vscode",
+   "frame_downloads": 45691881
+  },
+  {
+   "stratum": "S1",
+   "rank": 8,
+   "name": "devsense/composer-php-vscode",
+   "frame_downloads": 45655012
+  },
+  {
+   "stratum": "S1",
+   "rank": 9,
+   "name": "Shopify/ruby-lsp",
+   "frame_downloads": 45105914
+  },
+  {
+   "stratum": "S1",
+   "rank": 10,
+   "name": "devsense/phptools-vscode",
+   "frame_downloads": 45055302
+  },
+  {
+   "stratum": "S1",
+   "rank": 11,
+   "name": "golang/Go",
+   "frame_downloads": 44120443
+  },
+  {
+   "stratum": "S1",
+   "rank": 12,
+   "name": "vscjava/vscode-java-dependency",
+   "frame_downloads": 42767157
+  },
+  {
+   "stratum": "S1",
+   "rank": 13,
+   "name": "llvm-vs-code-extensions/vscode-clangd",
+   "frame_downloads": 32235746
+  },
+  {
+   "stratum": "S1",
+   "rank": 14,
+   "name": "vscjava/vscode-java-debug",
+   "frame_downloads": 29834427
+  },
+  {
+   "stratum": "S1",
+   "rank": 15,
+   "name": "vscjava/vscode-java-test",
+   "frame_downloads": 29169654
+  },
+  {
+   "stratum": "S1",
+   "rank": 16,
+   "name": "vscjava/vscode-maven",
+   "frame_downloads": 29044693
+  },
+  {
+   "stratum": "S1",
+   "rank": 17,
+   "name": "vscjava/vscode-gradle",
+   "frame_downloads": 28555520
+  },
+  {
+   "stratum": "S1",
+   "rank": 18,
+   "name": "vscjava/vscode-java-pack",
+   "frame_downloads": 24967195
+  },
+  {
+   "stratum": "S1",
+   "rank": 19,
+   "name": "eamodio/gitlens",
+   "frame_downloads": 20427176
+  },
+  {
+   "stratum": "S1",
+   "rank": 20,
+   "name": "ms-azuretools/vscode-containers",
+   "frame_downloads": 15412494
+  },
+  {
+   "stratum": "S1",
+   "rank": 21,
+   "name": "openai/chatgpt",
+   "frame_downloads": 15165059
+  },
+  {
+   "stratum": "S1",
+   "rank": 22,
+   "name": "magicstack/MagicPython",
+   "frame_downloads": 13127971
+  },
+  {
+   "stratum": "S1",
+   "rank": 23,
+   "name": "EricSia/pythonsnippets3",
+   "frame_downloads": 13094916
+  },
+  {
+   "stratum": "S1",
+   "rank": 24,
+   "name": "Vue/volar",
+   "frame_downloads": 12077712
+  },
+  {
+   "stratum": "S1",
+   "rank": 25,
+   "name": "ms-toolsai/jupyter",
+   "frame_downloads": 11968380
+  },
+  {
+   "stratum": "S1",
+   "rank": 26,
+   "name": "ms-toolsai/jupyter-renderers",
+   "frame_downloads": 11488657
+  },
+  {
+   "stratum": "S1",
+   "rank": 27,
+   "name": "ms-toolsai/jupyter-keymap",
+   "frame_downloads": 10319185
+  },
+  {
+   "stratum": "S1",
+   "rank": 28,
+   "name": "esbenp/prettier-vscode",
+   "frame_downloads": 10223352
+  },
+  {
+   "stratum": "S1",
+   "rank": 29,
+   "name": "ms-toolsai/vscode-jupyter-cell-tags",
+   "frame_downloads": 9740017
+  },
+  {
+   "stratum": "S1",
+   "rank": 30,
+   "name": "redhat/vscode-yaml",
+   "frame_downloads": 9701644
+  },
+  {
+   "stratum": "S1",
+   "rank": 31,
+   "name": "ms-toolsai/vscode-jupyter-slideshow",
+   "frame_downloads": 9671120
+  },
+  {
+   "stratum": "S1",
+   "rank": 32,
+   "name": "devsense/intelli-php-vscode",
+   "frame_downloads": 8009122
+  },
+  {
+   "stratum": "S1",
+   "rank": 33,
+   "name": "rust-lang/rust-analyzer",
+   "frame_downloads": 7881022
+  },
+  {
+   "stratum": "S1",
+   "rank": 34,
+   "name": "saoudrizwan/claude-dev",
+   "frame_downloads": 7683644
+  },
+  {
+   "stratum": "S1",
+   "rank": 35,
+   "name": "ms-azuretools/vscode-docker",
+   "frame_downloads": 7534663
+  },
+  {
+   "stratum": "S1",
+   "rank": 36,
+   "name": "PKief/material-icon-theme",
+   "frame_downloads": 7176083
+  },
+  {
+   "stratum": "S1",
+   "rank": 37,
+   "name": "dbaeumer/vscode-eslint",
+   "frame_downloads": 6955085
+  },
+  {
+   "stratum": "S1",
+   "rank": 38,
+   "name": "GitHub/vscode-pull-request-github",
+   "frame_downloads": 6833382
+  },
+  {
+   "stratum": "S1",
+   "rank": 39,
+   "name": "Dart-Code/dart-code",
+   "frame_downloads": 6518356
+  },
+  {
+   "stratum": "S1",
+   "rank": 40,
+   "name": "Dart-Code/flutter",
+   "frame_downloads": 5614858
+  },
+  {
+   "stratum": "S1",
+   "rank": 41,
+   "name": "jlcodes/antigravity-cockpit",
+   "frame_downloads": 5109269
+  },
+  {
+   "stratum": "S1",
+   "rank": 42,
+   "name": "quarto/quarto",
+   "frame_downloads": 5003775
+  },
+  {
+   "stratum": "S1",
+   "rank": 43,
+   "name": "kilocode/kilo-code",
+   "frame_downloads": 4983861
+  },
+  {
+   "stratum": "S1",
+   "rank": 44,
+   "name": "googlecloudtools/datacloud",
+   "frame_downloads": 4803297
+  },
+  {
+   "stratum": "S1",
+   "rank": 45,
+   "name": "GitHub/vscode-github-actions",
+   "frame_downloads": 4678933
+  },
+  {
+   "stratum": "S1",
+   "rank": 46,
+   "name": "anyscalecompute/anyscale-workspaces",
+   "frame_downloads": 4624656
+  },
+  {
+   "stratum": "S1",
+   "rank": 47,
+   "name": "Google/geminicodeassist",
+   "frame_downloads": 4537556
+  },
+  {
+   "stratum": "S1",
+   "rank": 48,
+   "name": "charliermarsh/ruff",
+   "frame_downloads": 4511797
+  },
+  {
+   "stratum": "S1",
+   "rank": 49,
+   "name": "amazonwebservices/aws-toolkit-vscode",
+   "frame_downloads": 4170380
+  },
+  {
+   "stratum": "S1",
+   "rank": 50,
+   "name": "MS-CEINTL/vscode-language-pack-zh-hans",
+   "frame_downloads": 4104364
+  },
+  {
+   "stratum": "S1",
+   "rank": 51,
+   "name": "mechatroner/rainbow-csv",
+   "frame_downloads": 3586055
+  },
+  {
+   "stratum": "S1",
+   "rank": 52,
+   "name": "posit/shiny",
+   "frame_downloads": 3312866
+  },
+  {
+   "stratum": "S1",
+   "rank": 53,
+   "name": "ms-vscode/js-debug",
+   "frame_downloads": 3302647
+  },
+  {
+   "stratum": "S1",
+   "rank": 54,
+   "name": "rangav/vscode-thunder-client",
+   "frame_downloads": 3270878
+  },
+  {
+   "stratum": "S1",
+   "rank": 55,
+   "name": "ritwickdey/LiveServer",
+   "frame_downloads": 3246546
+  },
+  {
+   "stratum": "S1",
+   "rank": 56,
+   "name": "GitLab/gitlab-workflow",
+   "frame_downloads": 3190639
+  },
+  {
+   "stratum": "S1",
+   "rank": 57,
+   "name": "detachhead/basedpyright",
+   "frame_downloads": 3154063
+  },
+  {
+   "stratum": "S1",
+   "rank": 58,
+   "name": "Angular/ng-template",
+   "frame_downloads": 3069508
+  },
+  {
+   "stratum": "S1",
+   "rank": 59,
+   "name": "aryansudhir/contextcheck",
+   "frame_downloads": 3000201
+  },
+  {
+   "stratum": "S1",
+   "rank": 60,
+   "name": "Codeium/windsurfPyright",
+   "frame_downloads": 2921118
+  },
+  {
+   "stratum": "S1",
+   "rank": 61,
+   "name": "synedra/auto-run-command",
+   "frame_downloads": 2850158
+  },
+  {
+   "stratum": "S1",
+   "rank": 62,
+   "name": "ms-vscode/powershell",
+   "frame_downloads": 2833460
+  },
+  {
+   "stratum": "S1",
+   "rank": 63,
+   "name": "bradlc/vscode-tailwindcss",
+   "frame_downloads": 2751178
+  },
+  {
+   "stratum": "S1",
+   "rank": 64,
+   "name": "shd101wyy/markdown-preview-enhanced",
+   "frame_downloads": 2747759
+  },
+  {
+   "stratum": "S1",
+   "rank": 65,
+   "name": "hashicorp/terraform",
+   "frame_downloads": 2680671
+  },
+  {
+   "stratum": "S1",
+   "rank": 66,
+   "name": "ms-vscode/cmake-tools",
+   "frame_downloads": 2536749
+  },
+  {
+   "stratum": "S1",
+   "rank": 67,
+   "name": "EditorConfig/EditorConfig",
+   "frame_downloads": 2469515
+  },
+  {
+   "stratum": "S1",
+   "rank": 68,
+   "name": "cweijan/vscode-office",
+   "frame_downloads": 2453458
+  },
+  {
+   "stratum": "S1",
+   "rank": 69,
+   "name": "REditorSupport/r",
+   "frame_downloads": 2451851
+  },
+  {
+   "stratum": "S1",
+   "rank": 70,
+   "name": "ms-vscode/live-server",
+   "frame_downloads": 2391208
+  },
+  {
+   "stratum": "S1",
+   "rank": 71,
+   "name": "openai/codex-audio",
+   "frame_downloads": 2389471
+  },
+  {
+   "stratum": "S1",
+   "rank": 72,
+   "name": "SonarSource/sonarlint-vscode",
+   "frame_downloads": 2387433
+  },
+  {
+   "stratum": "S1",
+   "rank": 73,
+   "name": "amazonwebservices/amazon-q-vscode",
+   "frame_downloads": 2369964
+  },
+  {
+   "stratum": "S1",
+   "rank": 74,
+   "name": "streetsidesoftware/code-spell-checker",
+   "frame_downloads": 2338283
+  },
+  {
+   "stratum": "S1",
+   "rank": 75,
+   "name": "bmewburn/vscode-intelephense-client",
+   "frame_downloads": 2309390
+  },
+  {
+   "stratum": "S1",
+   "rank": 76,
+   "name": "anysphere/pyright",
+   "frame_downloads": 2296763
+  },
+  {
+   "stratum": "S1",
+   "rank": 77,
+   "name": "svelte/svelte-vscode",
+   "frame_downloads": 2285998
+  },
+  {
+   "stratum": "S1",
+   "rank": 78,
+   "name": "ms-dotnettools/vscode-dotnet-runtime",
+   "frame_downloads": 2260242
+  },
+  {
+   "stratum": "S1",
+   "rank": 79,
+   "name": "ms-vscode/js-debug-companion",
+   "frame_downloads": 2221158
+  },
+  {
+   "stratum": "S1",
+   "rank": 80,
+   "name": "MermaidChart/vscode-mermaid-chart",
+   "frame_downloads": 2168477
+  },
+  {
+   "stratum": "S1",
+   "rank": 81,
+   "name": "VMware/vscode-spring-boot",
+   "frame_downloads": 2163847
+  },
+  {
+   "stratum": "S1",
+   "rank": 82,
+   "name": "ms-vscode/vscode-js-profile-table",
+   "frame_downloads": 2160654
+  },
+  {
+   "stratum": "S1",
+   "rank": 83,
+   "name": "Prisma/prisma-insider",
+   "frame_downloads": 2149766
+  },
+  {
+   "stratum": "S1",
+   "rank": 84,
+   "name": "vscodevim/vim",
+   "frame_downloads": 2101394
+  },
+  {
+   "stratum": "S1",
+   "rank": 85,
+   "name": "RooVeterinaryInc/roo-cline",
+   "frame_downloads": 2082980
+  },
+  {
+   "stratum": "S1",
+   "rank": 86,
+   "name": "jmxgrog/vscode-nuget-package-manager",
+   "frame_downloads": 2050678
+  },
+  {
+   "stratum": "S1",
+   "rank": 87,
+   "name": "DavidAnson/vscode-markdownlint",
+   "frame_downloads": 2040515
+  },
+  {
+   "stratum": "S1",
+   "rank": 88,
+   "name": "tomoki1207/pdf",
+   "frame_downloads": 1948091
+  },
+  {
+   "stratum": "S1",
+   "rank": 89,
+   "name": "aryansudhir/cognispec",
+   "frame_downloads": 1859700
+  },
+  {
+   "stratum": "S1",
+   "rank": 90,
+   "name": "redhat/vscode-xml",
+   "frame_downloads": 1843336
+  },
+  {
+   "stratum": "S1",
+   "rank": 91,
+   "name": "Continue/continue",
+   "frame_downloads": 1835470
+  },
+  {
+   "stratum": "S1",
+   "rank": 92,
+   "name": "ms-python/black-formatter",
+   "frame_downloads": 1816086
+  },
+  {
+   "stratum": "S1",
+   "rank": 93,
+   "name": "posit/publisher",
+   "frame_downloads": 1814182
+  },
+  {
+   "stratum": "S1",
+   "rank": 94,
+   "name": "MS-CEINTL/vscode-language-pack-ja",
+   "frame_downloads": 1783574
+  },
+  {
+   "stratum": "S1",
+   "rank": 95,
+   "name": "vscode-icons-team/vscode-icons",
+   "frame_downloads": 1671574
+  },
+  {
+   "stratum": "S1",
+   "rank": 96,
+   "name": "Google/gemini-cli-vscode-ide-companion",
+   "frame_downloads": 1612630
+  },
+  {
+   "stratum": "S1",
+   "rank": 97,
+   "name": "Prisma/prisma",
+   "frame_downloads": 1594061
+  },
+  {
+   "stratum": "S1",
+   "rank": 98,
+   "name": "highagency/pencildev",
+   "frame_downloads": 1580956
+  },
+  {
+   "stratum": "S1",
+   "rank": 99,
+   "name": "usernamehw/errorlens",
+   "frame_downloads": 1544561
+  },
+  {
+   "stratum": "S1",
+   "rank": 100,
+   "name": "vadimcn/vscode-lldb",
+   "frame_downloads": 1441145
+  },
+  {
+   "stratum": "S2",
+   "rank": 101,
+   "name": "cweijan/vscode-mysql-client2",
+   "frame_downloads": 1429893
+  },
+  {
+   "stratum": "S2",
+   "rank": 104,
+   "name": "seanwu/vscode-qt-for-python",
+   "frame_downloads": 1339078
+  },
+  {
+   "stratum": "S2",
+   "rank": 109,
+   "name": "NexrallCode/nexrall-code-vscode",
+   "frame_downloads": 1177791
+  },
+  {
+   "stratum": "S2",
+   "rank": 117,
+   "name": "huijbzhou/githd",
+   "frame_downloads": 1051147
+  },
+  {
+   "stratum": "S2",
+   "rank": 132,
+   "name": "MS-CEINTL/vscode-language-pack-es",
+   "frame_downloads": 943165
+  },
+  {
+   "stratum": "S2",
+   "rank": 136,
+   "name": "vitest/explorer",
+   "frame_downloads": 901356
+  },
+  {
+   "stratum": "S2",
+   "rank": 138,
+   "name": "ecmel/vscode-html-css",
+   "frame_downloads": 863706
+  },
+  {
+   "stratum": "S2",
+   "rank": 139,
+   "name": "atlassian/atlascode",
+   "frame_downloads": 857259
+  },
+  {
+   "stratum": "S2",
+   "rank": 146,
+   "name": "PrimaFuture/open-php-html-js-in-browser",
+   "frame_downloads": 803522
+  },
+  {
+   "stratum": "S2",
+   "rank": 167,
+   "name": "k--kato/intellij-idea-keybindings",
+   "frame_downloads": 691927
+  },
+  {
+   "stratum": "S2",
+   "rank": 172,
+   "name": "oderwat/indent-rainbow",
+   "frame_downloads": 673458
+  },
+  {
+   "stratum": "S2",
+   "rank": 173,
+   "name": "Toaock/vscode-css-custom-properties",
+   "frame_downloads": 672980
+  },
+  {
+   "stratum": "S2",
+   "rank": 174,
+   "name": "moonshot-ai/kimi-code",
+   "frame_downloads": 672791
+  },
+  {
+   "stratum": "S2",
+   "rank": 180,
+   "name": "MS-CEINTL/vscode-language-pack-ko",
+   "frame_downloads": 648776
+  },
+  {
+   "stratum": "S2",
+   "rank": 183,
+   "name": "TabNine/tabnine-vscode",
+   "frame_downloads": 640345
+  },
+  {
+   "stratum": "S2",
+   "rank": 185,
+   "name": "ms-vscode/makefile-tools",
+   "frame_downloads": 630548
+  },
+  {
+   "stratum": "S2",
+   "rank": 193,
+   "name": "tldraw-org/tldraw-vscode",
+   "frame_downloads": 612880
+  },
+  {
+   "stratum": "S2",
+   "rank": 218,
+   "name": "ms-vscode/cpptools-themes",
+   "frame_downloads": 538260
+  },
+  {
+   "stratum": "S2",
+   "rank": 219,
+   "name": "shenjiaolong/vue-helper",
+   "frame_downloads": 537153
+  },
+  {
+   "stratum": "S2",
+   "rank": 229,
+   "name": "KylinIdeTeam/cppdebug",
+   "frame_downloads": 512214
+  },
+  {
+   "stratum": "S2",
+   "rank": 234,
+   "name": "yoavbls/pretty-ts-errors",
+   "frame_downloads": 502855
+  },
+  {
+   "stratum": "S2",
+   "rank": 238,
+   "name": "vscode/html-language-features",
+   "frame_downloads": 485319
+  },
+  {
+   "stratum": "S2",
+   "rank": 239,
+   "name": "sourcegraph/cody-ai",
+   "frame_downloads": 484474
+  },
+  {
+   "stratum": "S2",
+   "rank": 244,
+   "name": "salesforce/salesforcedx-vscode-metadata",
+   "frame_downloads": 475554
+  },
+  {
+   "stratum": "S2",
+   "rank": 256,
+   "name": "astral-sh/ty",
+   "frame_downloads": 452916
+  },
+  {
+   "stratum": "S2",
+   "rank": 267,
+   "name": "vscode/html",
+   "frame_downloads": 434275
+  },
+  {
+   "stratum": "S2",
+   "rank": 274,
+   "name": "vscode/shellscript",
+   "frame_downloads": 415173
+  },
+  {
+   "stratum": "S2",
+   "rank": 288,
+   "name": "samuelcolvin/jinjahtml",
+   "frame_downloads": 396047
+  },
+  {
+   "stratum": "S2",
+   "rank": 289,
+   "name": "xabikos/JavaScriptSnippets",
+   "frame_downloads": 394406
+  },
+  {
+   "stratum": "S2",
+   "rank": 292,
+   "name": "vscode/ini",
+   "frame_downloads": 389855
+  },
+  {
+   "stratum": "S2",
+   "rank": 293,
+   "name": "vscode/java",
+   "frame_downloads": 389215
+  },
+  {
+   "stratum": "S2",
+   "rank": 295,
+   "name": "vscode/make",
+   "frame_downloads": 387280
+  },
+  {
+   "stratum": "S2",
+   "rank": 303,
+   "name": "monokai/theme-monokai-pro-vscode",
+   "frame_downloads": 368650
+  },
+  {
+   "stratum": "S2",
+   "rank": 307,
+   "name": "vscode/vscode-theme-seti",
+   "frame_downloads": 364460
+  },
+  {
+   "stratum": "S2",
+   "rank": 309,
+   "name": "docker/docker",
+   "frame_downloads": 359926
+  },
+  {
+   "stratum": "S2",
+   "rank": 310,
+   "name": "REditorSupport/r-syntax",
+   "frame_downloads": 359771
+  },
+  {
+   "stratum": "S2",
+   "rank": 311,
+   "name": "KevinRose/vsc-python-indent",
+   "frame_downloads": 359273
+  },
+  {
+   "stratum": "S2",
+   "rank": 322,
+   "name": "betterthantomorrow/calva",
+   "frame_downloads": 346868
+  },
+  {
+   "stratum": "S2",
+   "rank": 332,
+   "name": "vscode/jake",
+   "frame_downloads": 336846
+  },
+  {
+   "stratum": "S2",
+   "rank": 337,
+   "name": "eliostruyf/vscode-front-matter-beta",
+   "frame_downloads": 333769
+  },
+  {
+   "stratum": "S2",
+   "rank": 338,
+   "name": "vscode/theme-monokai",
+   "frame_downloads": 333628
+  },
+  {
+   "stratum": "S2",
+   "rank": 353,
+   "name": "superblocks/superblocks",
+   "frame_downloads": 322944
+  },
+  {
+   "stratum": "S2",
+   "rank": 363,
+   "name": "vscode/vb",
+   "frame_downloads": 316373
+  },
+  {
+   "stratum": "S2",
+   "rank": 371,
+   "name": "ms-edgedevtools/vscode-edge-devtools",
+   "frame_downloads": 300850
+  },
+  {
+   "stratum": "S2",
+   "rank": 372,
+   "name": "vscode/search-result",
+   "frame_downloads": 300331
+  },
+  {
+   "stratum": "S2",
+   "rank": 373,
+   "name": "bpruitt-goddard/mermaid-markdown-syntax-highlighting",
+   "frame_downloads": 299091
+  },
+  {
+   "stratum": "S2",
+   "rank": 378,
+   "name": "altimateai/vscode-altimate-mcp-server",
+   "frame_downloads": 290168
+  },
+  {
+   "stratum": "S2",
+   "rank": 383,
+   "name": "julialang/language-julia",
+   "frame_downloads": 279863
+  },
+  {
+   "stratum": "S2",
+   "rank": 397,
+   "name": "redhat/fabric8-analytics",
+   "frame_downloads": 262154
+  },
+  {
+   "stratum": "S2",
+   "rank": 404,
+   "name": "vscode/php",
+   "frame_downloads": 257205
+  },
+  {
+   "stratum": "S2",
+   "rank": 411,
+   "name": "jeff-hykin/better-cpp-syntax",
+   "frame_downloads": 247667
+  },
+  {
+   "stratum": "S2",
+   "rank": 414,
+   "name": "fisheva/eva-theme",
+   "frame_downloads": 237997
+  },
+  {
+   "stratum": "S2",
+   "rank": 421,
+   "name": "solomonkinard/search-history",
+   "frame_downloads": 231417
+  },
+  {
+   "stratum": "S2",
+   "rank": 423,
+   "name": "deemp/purs-keybindings",
+   "frame_downloads": 229246
+  },
+  {
+   "stratum": "S2",
+   "rank": 425,
+   "name": "tonybaloney/vscode-pets",
+   "frame_downloads": 227352
+  },
+  {
+   "stratum": "S2",
+   "rank": 429,
+   "name": "KylinIdeTeam/kylin-cpp-pack",
+   "frame_downloads": 224713
+  },
+  {
+   "stratum": "S2",
+   "rank": 430,
+   "name": "vscode/markdown-math",
+   "frame_downloads": 222809
+  },
+  {
+   "stratum": "S2",
+   "rank": 435,
+   "name": "mrmlnc/vscode-duplicate",
+   "frame_downloads": 222009
+  },
+  {
+   "stratum": "S2",
+   "rank": 439,
+   "name": "codezombiech/gitignore",
+   "frame_downloads": 218088
+  },
+  {
+   "stratum": "S2",
+   "rank": 447,
+   "name": "ubugeeei/vize",
+   "frame_downloads": 213385
+  },
+  {
+   "stratum": "S2",
+   "rank": 456,
+   "name": "mathematic/vscode-pdf",
+   "frame_downloads": 206040
+  },
+  {
+   "stratum": "S2",
+   "rank": 471,
+   "name": "loczek/next-js-ts-snippets",
+   "frame_downloads": 190192
+  },
+  {
+   "stratum": "S2",
+   "rank": 473,
+   "name": "vscode/simple-browser",
+   "frame_downloads": 187500
+  },
+  {
+   "stratum": "S2",
+   "rank": 493,
+   "name": "franneck94/vscode-c-cpp-config",
+   "frame_downloads": 178027
+  },
+  {
+   "stratum": "S2",
+   "rank": 503,
+   "name": "jeanp413/open-remote-wsl",
+   "frame_downloads": 166239
+  },
+  {
+   "stratum": "S2",
+   "rank": 505,
+   "name": "matt-rudge/auto-open-preview-panel",
+   "frame_downloads": 165043
+  },
+  {
+   "stratum": "S2",
+   "rank": 531,
+   "name": "geequlim/godot-tools",
+   "frame_downloads": 150569
+  },
+  {
+   "stratum": "S2",
+   "rank": 532,
+   "name": "eventyret/bootstrap-4-cdn-snippet",
+   "frame_downloads": 149447
+  },
+  {
+   "stratum": "S2",
+   "rank": 536,
+   "name": "tooltitudeteam/tooltitude-pb",
+   "frame_downloads": 147464
+  },
+  {
+   "stratum": "S2",
+   "rank": 540,
+   "name": "zaaack/markdown-editor",
+   "frame_downloads": 145564
+  },
+  {
+   "stratum": "S2",
+   "rank": 548,
+   "name": "LeonardSSH/vscord",
+   "frame_downloads": 142596
+  },
+  {
+   "stratum": "S2",
+   "rank": 571,
+   "name": "matepek/vscode-catch2-test-adapter",
+   "frame_downloads": 128639
+  },
+  {
+   "stratum": "S2",
+   "rank": 586,
+   "name": "edwinhuish/better-comments-next",
+   "frame_downloads": 121199
+  },
+  {
+   "stratum": "S2",
+   "rank": 592,
+   "name": "SPGoding/datapack-language-server",
+   "frame_downloads": 118931
+  },
+  {
+   "stratum": "S2",
+   "rank": 594,
+   "name": "tombonnike/vscode-status-bar-format-toggle",
+   "frame_downloads": 118623
+  },
+  {
+   "stratum": "S2",
+   "rank": 603,
+   "name": "Microi/v8-engine",
+   "frame_downloads": 116304
+  },
+  {
+   "stratum": "S2",
+   "rank": 605,
+   "name": "git-brain/git-brain",
+   "frame_downloads": 115583
+  },
+  {
+   "stratum": "S2",
+   "rank": 606,
+   "name": "rust-lang/rust",
+   "frame_downloads": 114943
+  },
+  {
+   "stratum": "S2",
+   "rank": 616,
+   "name": "Multiplayer/multiplayer",
+   "frame_downloads": 110917
+  },
+  {
+   "stratum": "S2",
+   "rank": 629,
+   "name": "bierner/emojisense",
+   "frame_downloads": 108028
+  },
+  {
+   "stratum": "S2",
+   "rank": 631,
+   "name": "miguelsolorio/fluent-icons",
+   "frame_downloads": 107230
+  },
+  {
+   "stratum": "S2",
+   "rank": 632,
+   "name": "hverlin/mise-vscode",
+   "frame_downloads": 106835
+  },
+  {
+   "stratum": "S2",
+   "rank": 633,
+   "name": "shivaprasanth/dothttp-code",
+   "frame_downloads": 106106
+  },
+  {
+   "stratum": "S2",
+   "rank": 634,
+   "name": "webfreak/debug",
+   "frame_downloads": 105958
+  },
+  {
+   "stratum": "S2",
+   "rank": 639,
+   "name": "MehediDracula/php-namespace-resolver",
+   "frame_downloads": 103927
+  },
+  {
+   "stratum": "S2",
+   "rank": 640,
+   "name": "ArthurLobo/easy-codesnap",
+   "frame_downloads": 103465
+  },
+  {
+   "stratum": "S2",
+   "rank": 647,
+   "name": "milleniumdawnmodteam/cwtools-md-edition",
+   "frame_downloads": 101165
+  },
+  {
+   "stratum": "S2",
+   "rank": 650,
+   "name": "Kelvin/vscode-sshfs",
+   "frame_downloads": 99861
+  },
+  {
+   "stratum": "S2",
+   "rank": 655,
+   "name": "Blackboxapp/blackboxagent",
+   "frame_downloads": 98349
+  },
+  {
+   "stratum": "S2",
+   "rank": 659,
+   "name": "Ionide/Ionide-fsharp",
+   "frame_downloads": 97545
+  },
+  {
+   "stratum": "S2",
+   "rank": 662,
+   "name": "rockuen/cli-launcher-for-claude",
+   "frame_downloads": 96932
+  },
+  {
+   "stratum": "S2",
+   "rank": 663,
+   "name": "ms-vscode/node-debug",
+   "frame_downloads": 96456
+  },
+  {
+   "stratum": "S2",
+   "rank": 676,
+   "name": "sdras/night-owl",
+   "frame_downloads": 92428
+  },
+  {
+   "stratum": "S2",
+   "rank": 677,
+   "name": "MS-CEINTL/vscode-language-pack-hu",
+   "frame_downloads": 91875
+  },
+  {
+   "stratum": "S2",
+   "rank": 684,
+   "name": "BroadcomMFD/ccf",
+   "frame_downloads": 90830
+  },
+  {
+   "stratum": "S2",
+   "rank": 699,
+   "name": "zhangchck/yds-hyperion",
+   "frame_downloads": 88179
+  },
+  {
+   "stratum": "S2",
+   "rank": 700,
+   "name": "vishalguptax/claude-manager",
+   "frame_downloads": 88171
+  },
+  {
+   "stratum": "S2",
+   "rank": 711,
+   "name": "iterative/dvc",
+   "frame_downloads": 86144
+  },
+  {
+   "stratum": "S2",
+   "rank": 715,
+   "name": "Knostic/kirin-openvsx",
+   "frame_downloads": 86000
+  },
+  {
+   "stratum": "S2",
+   "rank": 717,
+   "name": "ms-vscode/notepadplusplus-keybindings",
+   "frame_downloads": 85643
+  },
+  {
+   "stratum": "S2",
+   "rank": 723,
+   "name": "WallabyJs/wallaby-vscode",
+   "frame_downloads": 83817
+  },
+  {
+   "stratum": "S2",
+   "rank": 730,
+   "name": "adamraichu/docx-viewer",
+   "frame_downloads": 81827
+  },
+  {
+   "stratum": "S2",
+   "rank": 733,
+   "name": "robole/file-bunny",
+   "frame_downloads": 80687
+  },
+  {
+   "stratum": "S2",
+   "rank": 740,
+   "name": "Equinusocio/vsc-community-material-theme",
+   "frame_downloads": 79797
+  },
+  {
+   "stratum": "S2",
+   "rank": 747,
+   "name": "ToppyMicroServices/beads-git-graph",
+   "frame_downloads": 78872
+  },
+  {
+   "stratum": "S2",
+   "rank": 755,
+   "name": "mathiasfrohlich/Kotlin",
+   "frame_downloads": 77416
+  },
+  {
+   "stratum": "S2",
+   "rank": 776,
+   "name": "mblode/twig-language-2",
+   "frame_downloads": 74686
+  },
+  {
+   "stratum": "S2",
+   "rank": 786,
+   "name": "BroadcomMFD/cobol-language-support",
+   "frame_downloads": 73884
+  },
+  {
+   "stratum": "S2",
+   "rank": 787,
+   "name": "alfredoperez/speckit-companion",
+   "frame_downloads": 73838
+  },
+  {
+   "stratum": "S2",
+   "rank": 793,
+   "name": "salesforce/salesforce-vscode-slds",
+   "frame_downloads": 72527
+  },
+  {
+   "stratum": "S2",
+   "rank": 798,
+   "name": "deepsweep-ai/deepsweep",
+   "frame_downloads": 71759
+  },
+  {
+   "stratum": "S2",
+   "rank": 801,
+   "name": "arm/keil-studio-pack",
+   "frame_downloads": 71199
+  },
+  {
+   "stratum": "S2",
+   "rank": 807,
+   "name": "connectailab/connect-ai-lab",
+   "frame_downloads": 70423
+  },
+  {
+   "stratum": "S2",
+   "rank": 812,
+   "name": "vincaslt/highlight-matching-tag",
+   "frame_downloads": 69530
+  },
+  {
+   "stratum": "S2",
+   "rank": 816,
+   "name": "Boundary/baml-extension",
+   "frame_downloads": 68651
+  },
+  {
+   "stratum": "S2",
+   "rank": 818,
+   "name": "kater/kater",
+   "frame_downloads": 68521
+  },
+  {
+   "stratum": "S2",
+   "rank": 819,
+   "name": "Graphite/gti-vscode",
+   "frame_downloads": 68379
+  },
+  {
+   "stratum": "S2",
+   "rank": 823,
+   "name": "jaga/claude-persist-vscode",
+   "frame_downloads": 67944
+  },
+  {
+   "stratum": "S2",
+   "rank": 833,
+   "name": "Riteshkant/workspacegpt-extension",
+   "frame_downloads": 66290
+  },
+  {
+   "stratum": "S2",
+   "rank": 840,
+   "name": "luma/jupyter",
+   "frame_downloads": 65259
+  },
+  {
+   "stratum": "S2",
+   "rank": 842,
+   "name": "RobbOwen/synthwave-vscode",
+   "frame_downloads": 65209
+  },
+  {
+   "stratum": "S2",
+   "rank": 847,
+   "name": "intlayer/intlayer-vs-code-extension",
+   "frame_downloads": 64906
+  },
+  {
+   "stratum": "S2",
+   "rank": 850,
+   "name": "uni-helper/uni-app-schemas-vscode",
+   "frame_downloads": 64596
+  },
+  {
+   "stratum": "S2",
+   "rank": 851,
+   "name": "Odoo/odoo",
+   "frame_downloads": 64198
+  },
+  {
+   "stratum": "S2",
+   "rank": 855,
+   "name": "Google/cros-ide",
+   "frame_downloads": 64067
+  },
+  {
+   "stratum": "S2",
+   "rank": 858,
+   "name": "dcloud-ide/hbuilderx-language-services",
+   "frame_downloads": 63675
+  },
+  {
+   "stratum": "S2",
+   "rank": 860,
+   "name": "Wanow/antigravity-cockpit-multi-account",
+   "frame_downloads": 63435
+  },
+  {
+   "stratum": "S2",
+   "rank": 863,
+   "name": "mgt19937/typst-preview",
+   "frame_downloads": 63178
+  },
+  {
+   "stratum": "S2",
+   "rank": 868,
+   "name": "mtxr/sqltools-driver-mssql",
+   "frame_downloads": 62316
+  },
+  {
+   "stratum": "S2",
+   "rank": 877,
+   "name": "chrisatcursor/language-matlab",
+   "frame_downloads": 61430
+  },
+  {
+   "stratum": "S2",
+   "rank": 880,
+   "name": "xscriptor/xscriptor-themes",
+   "frame_downloads": 61044
+  },
+  {
+   "stratum": "S2",
+   "rank": 886,
+   "name": "CismonX/texinfo",
+   "frame_downloads": 59915
+  },
+  {
+   "stratum": "S2",
+   "rank": 891,
+   "name": "hendiaome/json-viewer-for-debug",
+   "frame_downloads": 59530
+  },
+  {
+   "stratum": "S2",
+   "rank": 909,
+   "name": "streetsidesoftware/code-spell-checker-spanish",
+   "frame_downloads": 57548
+  },
+  {
+   "stratum": "S2",
+   "rank": 911,
+   "name": "suhaibbinyounis/github-copilot-api-vscode",
+   "frame_downloads": 57153
+  },
+  {
+   "stratum": "S2",
+   "rank": 919,
+   "name": "pucelle/vscode-css-navigation",
+   "frame_downloads": 56461
+  },
+  {
+   "stratum": "S2",
+   "rank": 929,
+   "name": "arcanepolaris/arcanedev",
+   "frame_downloads": 55031
+  },
+  {
+   "stratum": "S2",
+   "rank": 934,
+   "name": "hudakf/cds",
+   "frame_downloads": 54117
+  },
+  {
+   "stratum": "S2",
+   "rank": 940,
+   "name": "file-icons/file-icons",
+   "frame_downloads": 53231
+  },
+  {
+   "stratum": "S2",
+   "rank": 949,
+   "name": "BaiduComate/internal-remote-development",
+   "frame_downloads": 51954
+  },
+  {
+   "stratum": "S2",
+   "rank": 955,
+   "name": "sleistner/vscode-fileutils",
+   "frame_downloads": 51145
+  },
+  {
+   "stratum": "S2",
+   "rank": 962,
+   "name": "DoHe/godot-format",
+   "frame_downloads": 50661
+  },
+  {
+   "stratum": "S2",
+   "rank": 972,
+   "name": "svelte/svelte-vscode-nightly",
+   "frame_downloads": 49543
+  },
+  {
+   "stratum": "S2",
+   "rank": 977,
+   "name": "vmikhailov/code-explorer-vscode",
+   "frame_downloads": 49133
+  },
+  {
+   "stratum": "S2",
+   "rank": 979,
+   "name": "mintlify/document",
+   "frame_downloads": 49040
+  },
+  {
+   "stratum": "S2",
+   "rank": 983,
+   "name": "bioinfo/markitdown-vscode",
+   "frame_downloads": 48610
+  },
+  {
+   "stratum": "S2",
+   "rank": 988,
+   "name": "kokororin/vscode-phpfmt",
+   "frame_downloads": 48342
+  },
+  {
+   "stratum": "S2",
+   "rank": 991,
+   "name": "arifszn/seemore-vscode",
+   "frame_downloads": 48082
+  },
+  {
+   "stratum": "S2",
+   "rank": 997,
+   "name": "theqtcompany/qt-ui",
+   "frame_downloads": 47619
+  },
+  {
+   "stratum": "S2",
+   "rank": 1000,
+   "name": "ripple-ts/ripple-ts-vscode-plugin",
+   "frame_downloads": 47258
+  },
+  {
+   "stratum": "S3",
+   "rank": 1084,
+   "name": "Grogg/grogg",
+   "frame_downloads": 41229
+  },
+  {
+   "stratum": "S3",
+   "rank": 1085,
+   "name": "SQLNB/sqlnb-visualizer",
+   "frame_downloads": 41217
+  },
+  {
+   "stratum": "S3",
+   "rank": 1202,
+   "name": "supermodel/supermodel",
+   "frame_downloads": 36087
+  },
+  {
+   "stratum": "S3",
+   "rank": 1277,
+   "name": "swirlsai/vscode-swirls",
+   "frame_downloads": 33068
+  },
+  {
+   "stratum": "S3",
+   "rank": 1298,
+   "name": "jbro/vscode-default-keybindings",
+   "frame_downloads": 32570
+  },
+  {
+   "stratum": "S3",
+   "rank": 1342,
+   "name": "redhat/vscode-commons",
+   "frame_downloads": 30621
+  },
+  {
+   "stratum": "S3",
+   "rank": 1355,
+   "name": "oxsecurity/ox-ide",
+   "frame_downloads": 30018
+  },
+  {
+   "stratum": "S3",
+   "rank": 1366,
+   "name": "PROxZIMA/sweetdracula",
+   "frame_downloads": 29693
+  },
+  {
+   "stratum": "S3",
+   "rank": 1382,
+   "name": "xinbo-tech/thincoder-vscode",
+   "frame_downloads": 29210
+  },
+  {
+   "stratum": "S3",
+   "rank": 1383,
+   "name": "mrmlnc/vscode-scss",
+   "frame_downloads": 29208
+  },
+  {
+   "stratum": "S3",
+   "rank": 1402,
+   "name": "imgildev/vscode-astro-generator",
+   "frame_downloads": 28693
+  },
+  {
+   "stratum": "S3",
+   "rank": 1408,
+   "name": "skyran/js-jsx-snippets",
+   "frame_downloads": 28521
+  },
+  {
+   "stratum": "S3",
+   "rank": 1443,
+   "name": "EricSia/pythonsnippets3pro",
+   "frame_downloads": 27378
+  },
+  {
+   "stratum": "S3",
+   "rank": 1474,
+   "name": "yogin/appmod-copilot",
+   "frame_downloads": 26325
+  },
+  {
+   "stratum": "S3",
+   "rank": 1489,
+   "name": "mubaidr/vuejs-extension-pack",
+   "frame_downloads": 26011
+  },
+  {
+   "stratum": "S3",
+   "rank": 1494,
+   "name": "wuzhengzhe/agent-resume-panel",
+   "frame_downloads": 25969
+  },
+  {
+   "stratum": "S3",
+   "rank": 1550,
+   "name": "kie-group/vscode-extension-kogito-bundle",
+   "frame_downloads": 24814
+  },
+  {
+   "stratum": "S3",
+   "rank": 1551,
+   "name": "usernamehw/commands",
+   "frame_downloads": 24806
+  },
+  {
+   "stratum": "S3",
+   "rank": 1585,
+   "name": "davidlday/languagetool-linter",
+   "frame_downloads": 24205
+  },
+  {
+   "stratum": "S3",
+   "rank": 1600,
+   "name": "SomewhatStationery/some-sass",
+   "frame_downloads": 23932
+  },
+  {
+   "stratum": "S3",
+   "rank": 1620,
+   "name": "yechielby/claude-code-rtl",
+   "frame_downloads": 23488
+  },
+  {
+   "stratum": "S3",
+   "rank": 1632,
+   "name": "neophack/git-graph-rs",
+   "frame_downloads": 23161
+  },
+  {
+   "stratum": "S3",
+   "rank": 1667,
+   "name": "devassure/devassure-agent-vscode-extension",
+   "frame_downloads": 22539
+  },
+  {
+   "stratum": "S3",
+   "rank": 1672,
+   "name": "aliariff/vscode-erb-beautify",
+   "frame_downloads": 22498
+  },
+  {
+   "stratum": "S3",
+   "rank": 1690,
+   "name": "Gydunhn/vsc-essentials",
+   "frame_downloads": 22215
+  },
+  {
+   "stratum": "S3",
+   "rank": 1732,
+   "name": "ce-dot-net/cursor-ace-extension",
+   "frame_downloads": 21612
+  },
+  {
+   "stratum": "S3",
+   "rank": 1745,
+   "name": "JScearcy/rust-doc-viewer",
+   "frame_downloads": 21409
+  },
+  {
+   "stratum": "S3",
+   "rank": 1810,
+   "name": "imgildev/vscode-auto-barrel",
+   "frame_downloads": 20333
+  },
+  {
+   "stratum": "S3",
+   "rank": 1828,
+   "name": "elcamilet/ssh-connect",
+   "frame_downloads": 20031
+  },
+  {
+   "stratum": "S3",
+   "rank": 1841,
+   "name": "christianlarsen/dspf-edit",
+   "frame_downloads": 19872
+  },
+  {
+   "stratum": "S3",
+   "rank": 1848,
+   "name": "picpio/picpio",
+   "frame_downloads": 19828
+  },
+  {
+   "stratum": "S3",
+   "rank": 1867,
+   "name": "redcapcollective/vscode-quarkus-elite-suite",
+   "frame_downloads": 19610
+  },
+  {
+   "stratum": "S3",
+   "rank": 1868,
+   "name": "robole/marky-stats",
+   "frame_downloads": 19605
+  },
+  {
+   "stratum": "S3",
+   "rank": 1871,
+   "name": "DanielX/civet",
+   "frame_downloads": 19522
+  },
+  {
+   "stratum": "S3",
+   "rank": 1886,
+   "name": "hojabri/slog-viewer",
+   "frame_downloads": 19347
+  },
+  {
+   "stratum": "S3",
+   "rank": 1907,
+   "name": "the0807/git-graph-plus",
+   "frame_downloads": 19043
+  },
+  {
+   "stratum": "S3",
+   "rank": 1962,
+   "name": "tailscale/vscode-tailscale",
+   "frame_downloads": 18260
+  },
+  {
+   "stratum": "S3",
+   "rank": 2026,
+   "name": "BroadcomMFD/opsrexx-language-support",
+   "frame_downloads": 17511
+  },
+  {
+   "stratum": "S3",
+   "rank": 2033,
+   "name": "project-accelerate/shared-state-store",
+   "frame_downloads": 17472
+  },
+  {
+   "stratum": "S3",
+   "rank": 2067,
+   "name": "Efsoo/forge-llm",
+   "frame_downloads": 17113
+  },
+  {
+   "stratum": "S3",
+   "rank": 2092,
+   "name": "fabioz/vscode-pydev-python-debugger",
+   "frame_downloads": 16860
+  },
+  {
+   "stratum": "S3",
+   "rank": 2145,
+   "name": "zovo/pptx-slide-viewer",
+   "frame_downloads": 16425
+  },
+  {
+   "stratum": "S3",
+   "rank": 2157,
+   "name": "kwickramasekara/opencode-chat-unofficial",
+   "frame_downloads": 16310
+  },
+  {
+   "stratum": "S3",
+   "rank": 2208,
+   "name": "ms-vscode/wasm-wasi-core",
+   "frame_downloads": 15815
+  },
+  {
+   "stratum": "S3",
+   "rank": 2214,
+   "name": "markdown-collab/markdown-collab-plugin",
+   "frame_downloads": 15766
+  },
+  {
+   "stratum": "S3",
+   "rank": 2241,
+   "name": "tarolling/stone-lang",
+   "frame_downloads": 15559
+  },
+  {
+   "stratum": "S3",
+   "rank": 2298,
+   "name": "jbearak/sight",
+   "frame_downloads": 15019
+  },
+  {
+   "stratum": "S3",
+   "rank": 2315,
+   "name": "studio-velte-distributor/pro-svelte-extension",
+   "frame_downloads": 14924
+  },
+  {
+   "stratum": "S3",
+   "rank": 2338,
+   "name": "deqra/deqra-vscode",
+   "frame_downloads": 14724
+  },
+  {
+   "stratum": "S3",
+   "rank": 2344,
+   "name": "tfsec/tfsec",
+   "frame_downloads": 14678
+  },
+  {
+   "stratum": "S3",
+   "rank": 2348,
+   "name": "AuryonInnovations/savyre-extension",
+   "frame_downloads": 14637
+  },
+  {
+   "stratum": "S3",
+   "rank": 2378,
+   "name": "BoostSecurity/boost-security",
+   "frame_downloads": 14469
+  },
+  {
+   "stratum": "S3",
+   "rank": 2396,
+   "name": "devshub-ai/devshub-python",
+   "frame_downloads": 14370
+  },
+  {
+   "stratum": "S3",
+   "rank": 2443,
+   "name": "JakePark/sidecar",
+   "frame_downloads": 13995
+  },
+  {
+   "stratum": "S3",
+   "rank": 2446,
+   "name": "antfu/theme-vitesse",
+   "frame_downloads": 13983
+  },
+  {
+   "stratum": "S3",
+   "rank": 2453,
+   "name": "pinage404/bash-extension-pack",
+   "frame_downloads": 13947
+  },
+  {
+   "stratum": "S3",
+   "rank": 2461,
+   "name": "nrigalle/claude-trace",
+   "frame_downloads": 13912
+  },
+  {
+   "stratum": "S3",
+   "rank": 2479,
+   "name": "saropa/saropa-workspace",
+   "frame_downloads": 13745
+  },
+  {
+   "stratum": "S3",
+   "rank": 2547,
+   "name": "pantajoe/vscode-elixir-credo",
+   "frame_downloads": 13351
+  },
+  {
+   "stratum": "S3",
+   "rank": 2549,
+   "name": "tuxtina/json2yaml",
+   "frame_downloads": 13324
+  },
+  {
+   "stratum": "S3",
+   "rank": 2556,
+   "name": "A11ySolutions/a11y-resolver-vscode-chat",
+   "frame_downloads": 13305
+  },
+  {
+   "stratum": "S3",
+   "rank": 2564,
+   "name": "evgeniypeshkov/syntax-highlighter",
+   "frame_downloads": 13274
+  },
+  {
+   "stratum": "S3",
+   "rank": 2594,
+   "name": "orivael/loop-graph-engineer",
+   "frame_downloads": 13096
+  },
+  {
+   "stratum": "S3",
+   "rank": 2601,
+   "name": "baryshevrs/angular-auto-import",
+   "frame_downloads": 13072
+  },
+  {
+   "stratum": "S3",
+   "rank": 2618,
+   "name": "webgrip/unfold",
+   "frame_downloads": 12974
+  },
+  {
+   "stratum": "S3",
+   "rank": 2660,
+   "name": "wolfbook/wolfbook",
+   "frame_downloads": 12737
+  },
+  {
+   "stratum": "S3",
+   "rank": 2679,
+   "name": "deepakgupta191199/save-commands",
+   "frame_downloads": 12612
+  },
+  {
+   "stratum": "S3",
+   "rank": 2683,
+   "name": "thanksben/devin-sessions",
+   "frame_downloads": 12571
+  },
+  {
+   "stratum": "S3",
+   "rank": 2699,
+   "name": "MiraBridge/mirabridge-vscode-extension",
+   "frame_downloads": 12483
+  },
+  {
+   "stratum": "S3",
+   "rank": 2723,
+   "name": "EddieDover/gdscript-formatter-linter",
+   "frame_downloads": 12311
+  },
+  {
+   "stratum": "S3",
+   "rank": 2767,
+   "name": "huacat/pink-theme",
+   "frame_downloads": 12091
+  },
+  {
+   "stratum": "S3",
+   "rank": 2831,
+   "name": "uloco/theme-bluloco-light",
+   "frame_downloads": 11806
+  },
+  {
+   "stratum": "S3",
+   "rank": 2860,
+   "name": "tintinweb/graphviz-interactive-preview",
+   "frame_downloads": 11689
+  },
+  {
+   "stratum": "S3",
+   "rank": 2878,
+   "name": "Montares/vbax",
+   "frame_downloads": 11569
+  },
+  {
+   "stratum": "S3",
+   "rank": 2893,
+   "name": "AI4YOU/vscode-openedge-pasoe",
+   "frame_downloads": 11493
+  },
+  {
+   "stratum": "S3",
+   "rank": 2905,
+   "name": "sap-partner-eng/python-installer-extension",
+   "frame_downloads": 11419
+  },
+  {
+   "stratum": "S3",
+   "rank": 2929,
+   "name": "Factory/factory-vscode-extension",
+   "frame_downloads": 11286
+  },
+  {
+   "stratum": "S3",
+   "rank": 2951,
+   "name": "brunnerh/insert-unicode",
+   "frame_downloads": 11189
+  },
+  {
+   "stratum": "S3",
+   "rank": 2956,
+   "name": "liuhualiang/luban",
+   "frame_downloads": 11174
+  },
+  {
+   "stratum": "S3",
+   "rank": 2984,
+   "name": "KylinIdeTeam/debug",
+   "frame_downloads": 11057
+  },
+  {
+   "stratum": "S3",
+   "rank": 3025,
+   "name": "bastndev/f1",
+   "frame_downloads": 10878
+  },
+  {
+   "stratum": "S3",
+   "rank": 3064,
+   "name": "shevaua/phpcs",
+   "frame_downloads": 10686
+  },
+  {
+   "stratum": "S3",
+   "rank": 3074,
+   "name": "classgrid/classgrid",
+   "frame_downloads": 10651
+  },
+  {
+   "stratum": "S3",
+   "rank": 3097,
+   "name": "lsaudon/l10nization",
+   "frame_downloads": 10521
+  },
+  {
+   "stratum": "S3",
+   "rank": 3102,
+   "name": "thingraph/cad-viewer",
+   "frame_downloads": 10511
+  },
+  {
+   "stratum": "S3",
+   "rank": 3163,
+   "name": "Codemesh/vscode-codemesh",
+   "frame_downloads": 10279
+  },
+  {
+   "stratum": "S3",
+   "rank": 3166,
+   "name": "cotion-theme-v2/cotion-theme",
+   "frame_downloads": 10274
+  },
+  {
+   "stratum": "S3",
+   "rank": 3275,
+   "name": "QverisAI/qveris-ai",
+   "frame_downloads": 9889
+  },
+  {
+   "stratum": "S3",
+   "rank": 3299,
+   "name": "zstings/claude-code-zh-cn",
+   "frame_downloads": 9793
+  },
+  {
+   "stratum": "S3",
+   "rank": 3310,
+   "name": "saropa/claude-chat-explorer",
+   "frame_downloads": 9767
+  },
+  {
+   "stratum": "S3",
+   "rank": 3320,
+   "name": "t-codespaces/ide-code-status",
+   "frame_downloads": 9712
+  },
+  {
+   "stratum": "S3",
+   "rank": 3333,
+   "name": "slevesque/vscode-3dviewer",
+   "frame_downloads": 9656
+  },
+  {
+   "stratum": "S3",
+   "rank": 3344,
+   "name": "komiyamma/commit-message-gene-by-codex",
+   "frame_downloads": 9618
+  },
+  {
+   "stratum": "S3",
+   "rank": 3406,
+   "name": "pierre-payen/jira-quick-info",
+   "frame_downloads": 9406
+  },
+  {
+   "stratum": "S3",
+   "rank": 3459,
+   "name": "vallyscode/cloud-vscode-theme",
+   "frame_downloads": 9243
+  },
+  {
+   "stratum": "S3",
+   "rank": 3470,
+   "name": "champrep/champrep-ai",
+   "frame_downloads": 9217
+  },
+  {
+   "stratum": "S3",
+   "rank": 3531,
+   "name": "aooiu/any-reader",
+   "frame_downloads": 8997
+  },
+  {
+   "stratum": "S3",
+   "rank": 3560,
+   "name": "solux-dev/cc-statusbar",
+   "frame_downloads": 8925
+  },
+  {
+   "stratum": "S3",
+   "rank": 3582,
+   "name": "Avoonix/pink-as-fox",
+   "frame_downloads": 8868
+  },
+  {
+   "stratum": "S3",
+   "rank": 3593,
+   "name": "Muzyu/deepseek-usage-monitor",
+   "frame_downloads": 8828
+  },
+  {
+   "stratum": "S3",
+   "rank": 3603,
+   "name": "FilipeMarquesJesus/lanes",
+   "frame_downloads": 8786
+  },
+  {
+   "stratum": "S3",
+   "rank": 3614,
+   "name": "jeff-hykin/better-csv-syntax",
+   "frame_downloads": 8752
+  },
+  {
+   "stratum": "S3",
+   "rank": 3620,
+   "name": "vibevote/vibe-vote",
+   "frame_downloads": 8743
+  },
+  {
+   "stratum": "S3",
+   "rank": 3640,
+   "name": "Lianues/pure-tavern",
+   "frame_downloads": 8688
+  },
+  {
+   "stratum": "S3",
+   "rank": 3655,
+   "name": "sap-partner-eng/sap-bas-extras",
+   "frame_downloads": 8650
+  },
+  {
+   "stratum": "S3",
+   "rank": 3668,
+   "name": "qbicorn/tarfase",
+   "frame_downloads": 8621
+  },
+  {
+   "stratum": "S3",
+   "rank": 3683,
+   "name": "thecalendre/data-file-viewer",
+   "frame_downloads": 8592
+  },
+  {
+   "stratum": "S3",
+   "rank": 3690,
+   "name": "hgchen/hgchen",
+   "frame_downloads": 8558
+  },
+  {
+   "stratum": "S3",
+   "rank": 3749,
+   "name": "schultek/jaspr-code",
+   "frame_downloads": 8417
+  },
+  {
+   "stratum": "S3",
+   "rank": 3834,
+   "name": "eprojac/seecodes-continious-review",
+   "frame_downloads": 8222
+  },
+  {
+   "stratum": "S3",
+   "rank": 3843,
+   "name": "ironbee-ai/ironbee-vscode",
+   "frame_downloads": 8203
+  },
+  {
+   "stratum": "S3",
+   "rank": 3847,
+   "name": "cweijan/openai-chat",
+   "frame_downloads": 8200
+  },
+  {
+   "stratum": "S3",
+   "rank": 3849,
+   "name": "microchip/mplab-data-visualizer",
+   "frame_downloads": 8194
+  },
+  {
+   "stratum": "S3",
+   "rank": 3853,
+   "name": "soloboi/solobois-settings-sync",
+   "frame_downloads": 8176
+  },
+  {
+   "stratum": "S3",
+   "rank": 3867,
+   "name": "BroadcomMFD/hbjs",
+   "frame_downloads": 8136
+  },
+  {
+   "stratum": "S3",
+   "rank": 3886,
+   "name": "virgilsisoe/python-auto-import",
+   "frame_downloads": 8098
+  },
+  {
+   "stratum": "S3",
+   "rank": 3941,
+   "name": "infosec-intern/yara",
+   "frame_downloads": 7983
+  },
+  {
+   "stratum": "S3",
+   "rank": 3962,
+   "name": "dsrkafuu/vscode-theme-aofuji",
+   "frame_downloads": 7926
+  },
+  {
+   "stratum": "S3",
+   "rank": 3985,
+   "name": "thias-se/llm-slop-detector",
+   "frame_downloads": 7843
+  },
+  {
+   "stratum": "S3",
+   "rank": 4107,
+   "name": "tsinghua-lau/TransGo",
+   "frame_downloads": 7647
+  },
+  {
+   "stratum": "S3",
+   "rank": 4126,
+   "name": "marudhu099/devnote",
+   "frame_downloads": 7607
+  },
+  {
+   "stratum": "S3",
+   "rank": 4128,
+   "name": "openubmc/openubmcstudio-codex",
+   "frame_downloads": 7605
+  },
+  {
+   "stratum": "S3",
+   "rank": 4145,
+   "name": "f5-sales-demo/xcsh",
+   "frame_downloads": 7563
+  },
+  {
+   "stratum": "S3",
+   "rank": 4167,
+   "name": "AssetToolLabs/mesh-viewer-vscode",
+   "frame_downloads": 7522
+  },
+  {
+   "stratum": "S3",
+   "rank": 4173,
+   "name": "asamarts/alint",
+   "frame_downloads": 7498
+  },
+  {
+   "stratum": "S3",
+   "rank": 4179,
+   "name": "joecodecreations/antigravity-automation",
+   "frame_downloads": 7493
+  },
+  {
+   "stratum": "S3",
+   "rank": 4193,
+   "name": "NicholasHsiang/vscode-ai-commit",
+   "frame_downloads": 7473
+  },
+  {
+   "stratum": "S3",
+   "rank": 4204,
+   "name": "UbonPatrusm/serverpulse",
+   "frame_downloads": 7458
+  },
+  {
+   "stratum": "S3",
+   "rank": 4209,
+   "name": "DivyanshuAgrawal/competitive-programming-helper",
+   "frame_downloads": 7448
+  },
+  {
+   "stratum": "S3",
+   "rank": 4241,
+   "name": "auiworks/amvim",
+   "frame_downloads": 7374
+  },
+  {
+   "stratum": "S3",
+   "rank": 4292,
+   "name": "pr1sm8/theme-panda",
+   "frame_downloads": 7279
+  },
+  {
+   "stratum": "S3",
+   "rank": 4295,
+   "name": "HenryLetellier/asperheader",
+   "frame_downloads": 7265
+  },
+  {
+   "stratum": "S3",
+   "rank": 4329,
+   "name": "terenceooi/token-saver-rtk-ide",
+   "frame_downloads": 7192
+  },
+  {
+   "stratum": "S3",
+   "rank": 4344,
+   "name": "simplicitesoftware/simplicite-vscode-tools",
+   "frame_downloads": 7154
+  },
+  {
+   "stratum": "S3",
+   "rank": 4355,
+   "name": "orellabacCR/snowscript-js",
+   "frame_downloads": 7138
+  },
+  {
+   "stratum": "S3",
+   "rank": 4440,
+   "name": "ilkka/google-java-format",
+   "frame_downloads": 6997
+  },
+  {
+   "stratum": "S3",
+   "rank": 4485,
+   "name": "EggR0/integrated-power",
+   "frame_downloads": 6922
+  },
+  {
+   "stratum": "S3",
+   "rank": 4616,
+   "name": "SeraFoundation/ai-vault",
+   "frame_downloads": 6760
+  },
+  {
+   "stratum": "S3",
+   "rank": 4637,
+   "name": "Omlet/omlet-vscode-extension",
+   "frame_downloads": 6726
+  },
+  {
+   "stratum": "S3",
+   "rank": 4652,
+   "name": "yuaotian/antigravity-proxy",
+   "frame_downloads": 6704
+  },
+  {
+   "stratum": "S3",
+   "rank": 4673,
+   "name": "open-southeners/tusk-php",
+   "frame_downloads": 6676
+  },
+  {
+   "stratum": "S3",
+   "rank": 4683,
+   "name": "markusvankempen/quantum-openqasm-assistant",
+   "frame_downloads": 6660
+  },
+  {
+   "stratum": "S3",
+   "rank": 4825,
+   "name": "GlobalArt/discord-vscode-rpc",
+   "frame_downloads": 6476
+  },
+  {
+   "stratum": "S3",
+   "rank": 4842,
+   "name": "cloudstudio/tencent-cloud-toolkit",
+   "frame_downloads": 6449
+  },
+  {
+   "stratum": "S3",
+   "rank": 4876,
+   "name": "zewish/greyburst",
+   "frame_downloads": 6408
+  },
+  {
+   "stratum": "S3",
+   "rank": 4891,
+   "name": "eliostruyf/send-to-copilot-cli",
+   "frame_downloads": 6388
+  },
+  {
+   "stratum": "S3",
+   "rank": 4894,
+   "name": "michael-yu/smart-commit-pilot",
+   "frame_downloads": 6383
+  },
+  {
+   "stratum": "S3",
+   "rank": 4936,
+   "name": "mousavian/ssh-config-syntax-highlighter",
+   "frame_downloads": 6328
+  },
+  {
+   "stratum": "S3",
+   "rank": 4964,
+   "name": "anindosarker/cc-history",
+   "frame_downloads": 6287
+  },
+  {
+   "stratum": "S3",
+   "rank": 4983,
+   "name": "Priyaank/ether-theme",
+   "frame_downloads": 6267
+  },
+  {
+   "stratum": "S4",
+   "rank": 5033,
+   "name": "sanzhardanybayev/vouch-review-coverage",
+   "frame_downloads": 6204
+  },
+  {
+   "stratum": "S4",
+   "rank": 5188,
+   "name": "gabemahoney/pycharm-dark-theme-for-python",
+   "frame_downloads": 6010
+  },
+  {
+   "stratum": "S4",
+   "rank": 5210,
+   "name": "MaheshDoiphode/codelens-ai",
+   "frame_downloads": 5973
+  },
+  {
+   "stratum": "S4",
+   "rank": 5307,
+   "name": "genius257/autoit",
+   "frame_downloads": 5832
+  },
+  {
+   "stratum": "S4",
+   "rank": 5332,
+   "name": "rafaelmaiolla/diff",
+   "frame_downloads": 5811
+  },
+  {
+   "stratum": "S4",
+   "rank": 5403,
+   "name": "HCLTechnologies/hclappscancodesweep",
+   "frame_downloads": 5724
+  },
+  {
+   "stratum": "S4",
+   "rank": 5520,
+   "name": "jarusll/class-browser",
+   "frame_downloads": 5573
+  },
+  {
+   "stratum": "S4",
+   "rank": 5562,
+   "name": "mutyai/mutyclipper",
+   "frame_downloads": 5526
+  },
+  {
+   "stratum": "S4",
+   "rank": 5615,
+   "name": "masanori-satake/skilltrace-solo",
+   "frame_downloads": 5477
+  },
+  {
+   "stratum": "S4",
+   "rank": 5849,
+   "name": "lucasliang/harness-connector-deepseek",
+   "frame_downloads": 5218
+  },
+  {
+   "stratum": "S4",
+   "rank": 5850,
+   "name": "LorisCro/super",
+   "frame_downloads": 5217
+  },
+  {
+   "stratum": "S4",
+   "rank": 5853,
+   "name": "BalajiR/rubymate",
+   "frame_downloads": 5214
+  },
+  {
+   "stratum": "S4",
+   "rank": 5905,
+   "name": "Guyutongxue/cpp-reference",
+   "frame_downloads": 5152
+  },
+  {
+   "stratum": "S4",
+   "rank": 5943,
+   "name": "ReadyStack/target-sdk-36-deadline-gate",
+   "frame_downloads": 5108
+  },
+  {
+   "stratum": "S4",
+   "rank": 5948,
+   "name": "Etsi0/class-collapse",
+   "frame_downloads": 5098
+  },
+  {
+   "stratum": "S4",
+   "rank": 5995,
+   "name": "wps-editor/wps-editor",
+   "frame_downloads": 5047
+  },
+  {
+   "stratum": "S4",
+   "rank": 6003,
+   "name": "ActivityWatch/aw-watcher-vscode",
+   "frame_downloads": 5036
+  },
+  {
+   "stratum": "S4",
+   "rank": 6075,
+   "name": "pshershov/blueberry-banana",
+   "frame_downloads": 4958
+  },
+  {
+   "stratum": "S4",
+   "rank": 6236,
+   "name": "jimeh/better-markdown-preview",
+   "frame_downloads": 4775
+  },
+  {
+   "stratum": "S4",
+   "rank": 6331,
+   "name": "bkaluza/claude-session-panel",
+   "frame_downloads": 4681
+  },
+  {
+   "stratum": "S4",
+   "rank": 6564,
+   "name": "medenor-fr/vscode-pull-request-codeberg",
+   "frame_downloads": 4458
+  },
+  {
+   "stratum": "S4",
+   "rank": 6569,
+   "name": "VladyslavVitko/ai-token-cost-tracker",
+   "frame_downloads": 4452
+  },
+  {
+   "stratum": "S4",
+   "rank": 6640,
+   "name": "apicircle/apicircle-vscode",
+   "frame_downloads": 4369
+  },
+  {
+   "stratum": "S4",
+   "rank": 6787,
+   "name": "cowibewa/kibana-pr-reviewer",
+   "frame_downloads": 4236
+  },
+  {
+   "stratum": "S4",
+   "rank": 6814,
+   "name": "ivan-kovarin/cursor-usage-pace",
+   "frame_downloads": 4220
+  },
+  {
+   "stratum": "S4",
+   "rank": 6840,
+   "name": "poffm/ui-test-visualizer",
+   "frame_downloads": 4203
+  },
+  {
+   "stratum": "S4",
+   "rank": 6867,
+   "name": "rcanpahali/claude-simple-stats-bar",
+   "frame_downloads": 4182
+  },
+  {
+   "stratum": "S4",
+   "rank": 6917,
+   "name": "escola-sinc/antigravity-customizations-manager",
+   "frame_downloads": 4146
+  },
+  {
+   "stratum": "S4",
+   "rank": 6926,
+   "name": "beatricebm/dcmview",
+   "frame_downloads": 4142
+  },
+  {
+   "stratum": "S4",
+   "rank": 7065,
+   "name": "anthonyattard/zoomer",
+   "frame_downloads": 4038
+  },
+  {
+   "stratum": "S4",
+   "rank": 7182,
+   "name": "salesforce/mule-dx-agentforce-extension-pack",
+   "frame_downloads": 3946
+  },
+  {
+   "stratum": "S4",
+   "rank": 7232,
+   "name": "pavlyshyn/typegraph-vscode",
+   "frame_downloads": 3913
+  },
+  {
+   "stratum": "S4",
+   "rank": 7270,
+   "name": "tangcent/one-ide",
+   "frame_downloads": 3888
+  },
+  {
+   "stratum": "S4",
+   "rank": 7383,
+   "name": "agsoft/codeaily",
+   "frame_downloads": 3794
+  },
+  {
+   "stratum": "S4",
+   "rank": 7395,
+   "name": "santkoh/markdown-multi-tab-preview",
+   "frame_downloads": 3788
+  },
+  {
+   "stratum": "S4",
+   "rank": 7412,
+   "name": "RobinBakshi/agentdeck",
+   "frame_downloads": 3773
+  },
+  {
+   "stratum": "S4",
+   "rank": 7468,
+   "name": "cuelangorg/vscode-cue",
+   "frame_downloads": 3741
+  },
+  {
+   "stratum": "S4",
+   "rank": 7512,
+   "name": "pruzenko/superdesign-auto-craft",
+   "frame_downloads": 3718
+  },
+  {
+   "stratum": "S4",
+   "rank": 7520,
+   "name": "wendylabsinc/wendy-vscode",
+   "frame_downloads": 3714
+  },
+  {
+   "stratum": "S4",
+   "rank": 7554,
+   "name": "emanuelsaramago/commit-message",
+   "frame_downloads": 3696
+  },
+  {
+   "stratum": "S4",
+   "rank": 7565,
+   "name": "spiracss/spiracss-comment-links",
+   "frame_downloads": 3687
+  },
+  {
+   "stratum": "S4",
+   "rank": 7590,
+   "name": "tesbo/kiro-gateway",
+   "frame_downloads": 3668
+  },
+  {
+   "stratum": "S4",
+   "rank": 7624,
+   "name": "Nitcloud/digital-ide",
+   "frame_downloads": 3647
+  },
+  {
+   "stratum": "S4",
+   "rank": 7625,
+   "name": "techcodinz/ckb-vscode",
+   "frame_downloads": 3647
+  },
+  {
+   "stratum": "S4",
+   "rank": 7711,
+   "name": "Anksio/tsoding-emacs-gruber-minimal",
+   "frame_downloads": 3589
+  },
+  {
+   "stratum": "S4",
+   "rank": 7882,
+   "name": "ReadyStack/reisekosten-pruefer-2026",
+   "frame_downloads": 3490
+  },
+  {
+   "stratum": "S4",
+   "rank": 7898,
+   "name": "gdhillon/dataverse-assemblies",
+   "frame_downloads": 3481
+  },
+  {
+   "stratum": "S4",
+   "rank": 7961,
+   "name": "pfwobcke/vscode-ttf",
+   "frame_downloads": 3440
+  },
+  {
+   "stratum": "S4",
+   "rank": 8190,
+   "name": "BIRDCC/bird2-lsp",
+   "frame_downloads": 3314
+  },
+  {
+   "stratum": "S4",
+   "rank": 8237,
+   "name": "baran-wang/vscode-theme-jetbrains-new-ui",
+   "frame_downloads": 3290
+  },
+  {
+   "stratum": "S4",
+   "rank": 8336,
+   "name": "wallaceferreira/delphi-ide-theme",
+   "frame_downloads": 3222
+  },
+  {
+   "stratum": "S4",
+   "rank": 8367,
+   "name": "AhmedYoussef/pandoc-vscode",
+   "frame_downloads": 3205
+  },
+  {
+   "stratum": "S4",
+   "rank": 8399,
+   "name": "influrium/haxe-jsx",
+   "frame_downloads": 3191
+  },
+  {
+   "stratum": "S4",
+   "rank": 8433,
+   "name": "masanori-satake/structmap-solo",
+   "frame_downloads": 3173
+  },
+  {
+   "stratum": "S4",
+   "rank": 8455,
+   "name": "pbrooks/maxdop",
+   "frame_downloads": 3161
+  },
+  {
+   "stratum": "S4",
+   "rank": 8522,
+   "name": "nolindnaidoo/jevlint-le",
+   "frame_downloads": 3125
+  },
+  {
+   "stratum": "S4",
+   "rank": 8574,
+   "name": "SammyColon/go-builder-pattern-boilerplate",
+   "frame_downloads": 3099
+  },
+  {
+   "stratum": "S4",
+   "rank": 8575,
+   "name": "Wattenberger/footsteps",
+   "frame_downloads": 3098
+  },
+  {
+   "stratum": "S4",
+   "rank": 8594,
+   "name": "golproductions/gol-check",
+   "frame_downloads": 3092
+  },
+  {
+   "stratum": "S4",
+   "rank": 8639,
+   "name": "jayblack388/md-lint",
+   "frame_downloads": 3072
+  },
+  {
+   "stratum": "S4",
+   "rank": 8646,
+   "name": "slaugaus/open-with-system",
+   "frame_downloads": 3068
+  },
+  {
+   "stratum": "S4",
+   "rank": 8722,
+   "name": "freerave/dotenvy",
+   "frame_downloads": 3035
+  },
+  {
+   "stratum": "S4",
+   "rank": 8894,
+   "name": "danielvartan/logoscope",
+   "frame_downloads": 2964
+  },
+  {
+   "stratum": "S4",
+   "rank": 8907,
+   "name": "trybick/terminal-zoom",
+   "frame_downloads": 2952
+  },
+  {
+   "stratum": "S4",
+   "rank": 9038,
+   "name": "chicoff/mapfile",
+   "frame_downloads": 2895
+  },
+  {
+   "stratum": "S4",
+   "rank": 9078,
+   "name": "ticketyboo-dev/ticketyboo",
+   "frame_downloads": 2881
+  },
+  {
+   "stratum": "S4",
+   "rank": 9312,
+   "name": "WildestAI/wildest-vscode-ext",
+   "frame_downloads": 2787
+  },
+  {
+   "stratum": "S4",
+   "rank": 9387,
+   "name": "VibeScout/vibe-scout",
+   "frame_downloads": 2755
+  },
+  {
+   "stratum": "S4",
+   "rank": 9668,
+   "name": "carlosperate/bbcmicrobit-micropython",
+   "frame_downloads": 2668
+  },
+  {
+   "stratum": "S4",
+   "rank": 9671,
+   "name": "olegease/son-dark-eight",
+   "frame_downloads": 2667
+  },
+  {
+   "stratum": "S4",
+   "rank": 9715,
+   "name": "GitPlace/gitplace",
+   "frame_downloads": 2648
+  },
+  {
+   "stratum": "S4",
+   "rank": 9878,
+   "name": "AirSQLite/airsqlite",
+   "frame_downloads": 2600
+  },
+  {
+   "stratum": "S4",
+   "rank": 9883,
+   "name": "statewavedev/statewave-ide-companion",
+   "frame_downloads": 2598
+  },
+  {
+   "stratum": "S4",
+   "rank": 9961,
+   "name": "mikoto/bluelamp",
+   "frame_downloads": 2571
+  },
+  {
+   "stratum": "S4",
+   "rank": 10007,
+   "name": "rishabhsai/yap-cursor-extension",
+   "frame_downloads": 2557
+  },
+  {
+   "stratum": "S4",
+   "rank": 10065,
+   "name": "meness/slashi",
+   "frame_downloads": 2538
+  },
+  {
+   "stratum": "S4",
+   "rank": 10130,
+   "name": "sachinhg/knowledge-bank-mcp",
+   "frame_downloads": 2522
+  },
+  {
+   "stratum": "S4",
+   "rank": 10217,
+   "name": "dlasagno/rasi",
+   "frame_downloads": 2492
+  },
+  {
+   "stratum": "S4",
+   "rank": 10227,
+   "name": "open-context/open-context-engine",
+   "frame_downloads": 2489
+  },
+  {
+   "stratum": "S4",
+   "rank": 10305,
+   "name": "paneherd/usage-meter",
+   "frame_downloads": 2468
+  },
+  {
+   "stratum": "S4",
+   "rank": 10483,
+   "name": "igamesx/paste-enhance",
+   "frame_downloads": 2416
+  },
+  {
+   "stratum": "S4",
+   "rank": 10569,
+   "name": "WelltestedAI/fluttergpt",
+   "frame_downloads": 2387
+  },
+  {
+   "stratum": "S4",
+   "rank": 10630,
+   "name": "davis-are/drupal-sdc-helper",
+   "frame_downloads": 2367
+  },
+  {
+   "stratum": "S4",
+   "rank": 10631,
+   "name": "ChaitanyaShahare/lazygit",
+   "frame_downloads": 2367
+  },
+  {
+   "stratum": "S4",
+   "rank": 10740,
+   "name": "DenizhanDaklr/symbolon-for-copilot",
+   "frame_downloads": 2329
+  },
+  {
+   "stratum": "S4",
+   "rank": 10764,
+   "name": "lit/lit-snippets",
+   "frame_downloads": 2321
+  },
+  {
+   "stratum": "S4",
+   "rank": 10831,
+   "name": "csskit/csskit",
+   "frame_downloads": 2302
+  },
+  {
+   "stratum": "S4",
+   "rank": 10844,
+   "name": "explodingcamera/1am",
+   "frame_downloads": 2295
+  },
+  {
+   "stratum": "S4",
+   "rank": 10857,
+   "name": "mkdesilva/kiro-dark-theme",
+   "frame_downloads": 2291
+  },
+  {
+   "stratum": "S4",
+   "rank": 10917,
+   "name": "riturajshakti/telegraph-rest-api-client",
+   "frame_downloads": 2269
+  },
+  {
+   "stratum": "S4",
+   "rank": 11048,
+   "name": "gaomd/gaogrid",
+   "frame_downloads": 2231
+  },
+  {
+   "stratum": "S4",
+   "rank": 11082,
+   "name": "VKrishna04/dev-prune",
+   "frame_downloads": 2221
+  },
+  {
+   "stratum": "S4",
+   "rank": 11163,
+   "name": "danielgtaylor/structured-data-templates",
+   "frame_downloads": 2199
+  },
+  {
+   "stratum": "S4",
+   "rank": 11165,
+   "name": "anbudev/ag-mission-hub-anbudev",
+   "frame_downloads": 2199
+  },
+  {
+   "stratum": "S4",
+   "rank": 11247,
+   "name": "bima-putrasyah/laravel-api-generator-bima",
+   "frame_downloads": 2173
+  },
+  {
+   "stratum": "S4",
+   "rank": 11250,
+   "name": "wyzax/solana-step-debugger",
+   "frame_downloads": 2172
+  },
+  {
+   "stratum": "S4",
+   "rank": 11253,
+   "name": "chrisatcursor/guided-development",
+   "frame_downloads": 2172
+  },
+  {
+   "stratum": "S4",
+   "rank": 11352,
+   "name": "dang-w/theme-amber-schematic",
+   "frame_downloads": 2145
+  },
+  {
+   "stratum": "S4",
+   "rank": 11379,
+   "name": "gh555/Rich-Note",
+   "frame_downloads": 2139
+  },
+  {
+   "stratum": "S4",
+   "rank": 11391,
+   "name": "voidaliot/aliot-software-architecture",
+   "frame_downloads": 2136
+  },
+  {
+   "stratum": "S4",
+   "rank": 11444,
+   "name": "gaplo917/gapstylevs",
+   "frame_downloads": 2123
+  },
+  {
+   "stratum": "S4",
+   "rank": 11447,
+   "name": "dao-woo/pipeline-relay",
+   "frame_downloads": 2123
+  },
+  {
+   "stratum": "S4",
+   "rank": 11534,
+   "name": "Pascal-D/dogescript-vscode",
+   "frame_downloads": 2105
+  },
+  {
+   "stratum": "S4",
+   "rank": 11535,
+   "name": "devzhaoyou/better-one-dark-vivid-theme",
+   "frame_downloads": 2105
+  },
+  {
+   "stratum": "S4",
+   "rank": 11587,
+   "name": "benhouston3d/mtlx-vscode-extension",
+   "frame_downloads": 2094
+  },
+  {
+   "stratum": "S4",
+   "rank": 11707,
+   "name": "jackywjs/quick-ai",
+   "frame_downloads": 2067
+  },
+  {
+   "stratum": "S4",
+   "rank": 11814,
+   "name": "tlgkccampbell/code-ca65",
+   "frame_downloads": 2045
+  },
+  {
+   "stratum": "S4",
+   "rank": 11918,
+   "name": "frunoob/ankimini",
+   "frame_downloads": 2024
+  },
+  {
+   "stratum": "S4",
+   "rank": 12397,
+   "name": "marcosbuilds/minigames",
+   "frame_downloads": 1927
+  },
+  {
+   "stratum": "S4",
+   "rank": 12399,
+   "name": "testmind-hq/vscode-hurl",
+   "frame_downloads": 1927
+  },
+  {
+   "stratum": "S4",
+   "rank": 12431,
+   "name": "solomonkinard/workspace-include-what-you-use",
+   "frame_downloads": 1922
+  },
+  {
+   "stratum": "S4",
+   "rank": 12453,
+   "name": "cemkurtulus/agent-pipeline",
+   "frame_downloads": 1919
+  },
+  {
+   "stratum": "S4",
+   "rank": 12471,
+   "name": "I-Synergy/aiworkspacemanager",
+   "frame_downloads": 1913
+  },
+  {
+   "stratum": "S4",
+   "rank": 12704,
+   "name": "saurabhwankhade/dragonfly",
+   "frame_downloads": 1856
+  },
+  {
+   "stratum": "S4",
+   "rank": 12707,
+   "name": "Pawz/polytoria-lua",
+   "frame_downloads": 1855
+  },
+  {
+   "stratum": "S4",
+   "rank": 12784,
+   "name": "alongST/python-prompt",
+   "frame_downloads": 1841
+  },
+  {
+   "stratum": "S4",
+   "rank": 12858,
+   "name": "madhosoi/madhosoi-theme",
+   "frame_downloads": 1826
+  },
+  {
+   "stratum": "S4",
+   "rank": 12867,
+   "name": "ShiboDing/vibe-signal",
+   "frame_downloads": 1825
+  },
+  {
+   "stratum": "S4",
+   "rank": 12871,
+   "name": "freerave/codetune",
+   "frame_downloads": 1824
+  },
+  {
+   "stratum": "S4",
+   "rank": 12902,
+   "name": "smartorch/smartorch",
+   "frame_downloads": 1818
+  },
+  {
+   "stratum": "S4",
+   "rank": 12993,
+   "name": "api-explorer/api-explorer",
+   "frame_downloads": 1797
+  },
+  {
+   "stratum": "S4",
+   "rank": 13057,
+   "name": "jeddak/md-manager",
+   "frame_downloads": 1785
+  },
+  {
+   "stratum": "S4",
+   "rank": 13144,
+   "name": "GA-Meta-Vision/skip-google-antigravity",
+   "frame_downloads": 1763
+  },
+  {
+   "stratum": "S4",
+   "rank": 13193,
+   "name": "Natsummerance/readmd-vscode",
+   "frame_downloads": 1752
+  },
+  {
+   "stratum": "S4",
+   "rank": 13248,
+   "name": "texyon/texyon",
+   "frame_downloads": 1740
+  },
+  {
+   "stratum": "S4",
+   "rank": 13345,
+   "name": "dant2021/error-context-collector",
+   "frame_downloads": 1717
+  },
+  {
+   "stratum": "S4",
+   "rank": 13347,
+   "name": "MohamedNashaat00/suiteforge",
+   "frame_downloads": 1717
+  },
+  {
+   "stratum": "S4",
+   "rank": 13424,
+   "name": "agentself/codex-usage",
+   "frame_downloads": 1697
+  },
+  {
+   "stratum": "S4",
+   "rank": 13474,
+   "name": "devcut/devcut-for-vscode",
+   "frame_downloads": 1686
+  },
+  {
+   "stratum": "S4",
+   "rank": 13485,
+   "name": "AviranRevach/css-inspector-mini",
+   "frame_downloads": 1684
+  },
+  {
+   "stratum": "S4",
+   "rank": 13585,
+   "name": "kson/kson",
+   "frame_downloads": 1663
+  },
+  {
+   "stratum": "S4",
+   "rank": 13641,
+   "name": "tuplebase/tuplebase",
+   "frame_downloads": 1651
+  },
+  {
+   "stratum": "S4",
+   "rank": 13730,
+   "name": "bearylabs/doom-workspace",
+   "frame_downloads": 1630
+  },
+  {
+   "stratum": "S4",
+   "rank": 13735,
+   "name": "macdara/clear-resume",
+   "frame_downloads": 1629
+  },
+  {
+   "stratum": "S4",
+   "rank": 13841,
+   "name": "jinshaohui/comp-insight",
+   "frame_downloads": 1609
+  },
+  {
+   "stratum": "S4",
+   "rank": 13947,
+   "name": "studiohaze/lispex",
+   "frame_downloads": 1584
+  },
+  {
+   "stratum": "S4",
+   "rank": 14059,
+   "name": "whistlerdigital/bastion",
+   "frame_downloads": 1558
+  },
+  {
+   "stratum": "S4",
+   "rank": 14104,
+   "name": "stackcraftlab/go-ahead",
+   "frame_downloads": 1549
+  },
+  {
+   "stratum": "S4",
+   "rank": 14337,
+   "name": "pbstar/cc-enhancer",
+   "frame_downloads": 1494
+  },
+  {
+   "stratum": "S4",
+   "rank": 14395,
+   "name": "catalystproject/catalyst-evidence-graph",
+   "frame_downloads": 1481
+  },
+  {
+   "stratum": "S4",
+   "rank": 14494,
+   "name": "CodeMind/xingyun-codemind",
+   "frame_downloads": 1462
+  },
+  {
+   "stratum": "S4",
+   "rank": 14600,
+   "name": "AI-Code-Risk/ai-code-risk-firewall",
+   "frame_downloads": 1440
+  },
+  {
+   "stratum": "S4",
+   "rank": 14609,
+   "name": "MancSoftware/paper-trail",
+   "frame_downloads": 1439
+  },
+  {
+   "stratum": "S4",
+   "rank": 14617,
+   "name": "nf3t/nifi-flowfile-extension",
+   "frame_downloads": 1438
+  },
+  {
+   "stratum": "S4",
+   "rank": 14620,
+   "name": "kftcda/rigswig",
+   "frame_downloads": 1438
+  },
+  {
+   "stratum": "S4",
+   "rank": 14786,
+   "name": "llmemory/llmemory",
+   "frame_downloads": 1407
+  },
+  {
+   "stratum": "S4",
+   "rank": 14863,
+   "name": "AikidoSecurity/aikido-endpoint-test",
+   "frame_downloads": 1393
+  },
+  {
+   "stratum": "S4",
+   "rank": 14866,
+   "name": "notpushkin/atom-mac-keybindings",
+   "frame_downloads": 1392
+  },
+  {
+   "stratum": "S4",
+   "rank": 14930,
+   "name": "dharanijayakanthan/agent-feeder-vscode",
+   "frame_downloads": 1383
+  },
+  {
+   "stratum": "S4",
+   "rank": 14993,
+   "name": "vertexdata/adaptive-k-toolkit",
+   "frame_downloads": 1373
+  }
+ ]
+}

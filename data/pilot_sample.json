@@ -1,0 +1,295 @@
+{
+ "mode": "pilot",
+ "seed": 7801,
+ "n": 48,
+ "sample": [
+  {
+   "stratum": "S1",
+   "rank": 10,
+   "name": "devsense/phptools-vscode",
+   "frame_downloads": 45055302
+  },
+  {
+   "stratum": "S1",
+   "rank": 17,
+   "name": "vscjava/vscode-gradle",
+   "frame_downloads": 28555520
+  },
+  {
+   "stratum": "S1",
+   "rank": 18,
+   "name": "vscjava/vscode-java-pack",
+   "frame_downloads": 24967195
+  },
+  {
+   "stratum": "S1",
+   "rank": 34,
+   "name": "saoudrizwan/claude-dev",
+   "frame_downloads": 7683644
+  },
+  {
+   "stratum": "S1",
+   "rank": 43,
+   "name": "kilocode/kilo-code",
+   "frame_downloads": 4983861
+  },
+  {
+   "stratum": "S1",
+   "rank": 47,
+   "name": "Google/geminicodeassist",
+   "frame_downloads": 4537556
+  },
+  {
+   "stratum": "S1",
+   "rank": 50,
+   "name": "MS-CEINTL/vscode-language-pack-zh-hans",
+   "frame_downloads": 4104364
+  },
+  {
+   "stratum": "S1",
+   "rank": 57,
+   "name": "detachhead/basedpyright",
+   "frame_downloads": 3154063
+  },
+  {
+   "stratum": "S1",
+   "rank": 74,
+   "name": "streetsidesoftware/code-spell-checker",
+   "frame_downloads": 2338283
+  },
+  {
+   "stratum": "S1",
+   "rank": 88,
+   "name": "tomoki1207/pdf",
+   "frame_downloads": 1948091
+  },
+  {
+   "stratum": "S1",
+   "rank": 96,
+   "name": "Google/gemini-cli-vscode-ide-companion",
+   "frame_downloads": 1612630
+  },
+  {
+   "stratum": "S1",
+   "rank": 100,
+   "name": "vadimcn/vscode-lldb",
+   "frame_downloads": 1441145
+  },
+  {
+   "stratum": "S2",
+   "rank": 188,
+   "name": "Catppuccin/catppuccin-vsc",
+   "frame_downloads": 623509
+  },
+  {
+   "stratum": "S2",
+   "rank": 250,
+   "name": "vscode/xml",
+   "frame_downloads": 464944
+  },
+  {
+   "stratum": "S2",
+   "rank": 323,
+   "name": "vscode/clojure",
+   "frame_downloads": 344387
+  },
+  {
+   "stratum": "S2",
+   "rank": 329,
+   "name": "vscode/hlsl",
+   "frame_downloads": 339135
+  },
+  {
+   "stratum": "S2",
+   "rank": 405,
+   "name": "DanielSanMedium/dscodegpt",
+   "frame_downloads": 255662
+  },
+  {
+   "stratum": "S2",
+   "rank": 470,
+   "name": "vscode/diff",
+   "frame_downloads": 191168
+  },
+  {
+   "stratum": "S2",
+   "rank": 532,
+   "name": "eventyret/bootstrap-4-cdn-snippet",
+   "frame_downloads": 149447
+  },
+  {
+   "stratum": "S2",
+   "rank": 776,
+   "name": "mblode/twig-language-2",
+   "frame_downloads": 74686
+  },
+  {
+   "stratum": "S2",
+   "rank": 780,
+   "name": "sourcegraph/cody-testing",
+   "frame_downloads": 74413
+  },
+  {
+   "stratum": "S2",
+   "rank": 783,
+   "name": "texra-ai/texra",
+   "frame_downloads": 74277
+  },
+  {
+   "stratum": "S2",
+   "rank": 789,
+   "name": "antfu/browse-lite",
+   "frame_downloads": 73750
+  },
+  {
+   "stratum": "S2",
+   "rank": 953,
+   "name": "mark-wiemer/vscode-autohotkey-plus-plus",
+   "frame_downloads": 51549
+  },
+  {
+   "stratum": "S3",
+   "rank": 1463,
+   "name": "Superfocus/superfocus",
+   "frame_downloads": 26531
+  },
+  {
+   "stratum": "S3",
+   "rank": 1737,
+   "name": "moocfi/test-my-code",
+   "frame_downloads": 21545
+  },
+  {
+   "stratum": "S3",
+   "rank": 1777,
+   "name": "chenglou92/rescript-vscode",
+   "frame_downloads": 21009
+  },
+  {
+   "stratum": "S3",
+   "rank": 2048,
+   "name": "young1lin/mybatis-boost",
+   "frame_downloads": 17315
+  },
+  {
+   "stratum": "S3",
+   "rank": 2097,
+   "name": "yutabee/unmute-video",
+   "frame_downloads": 16807
+  },
+  {
+   "stratum": "S3",
+   "rank": 2250,
+   "name": "jmbarzee/twf-syntax",
+   "frame_downloads": 15472
+  },
+  {
+   "stratum": "S3",
+   "rank": 3694,
+   "name": "gpsolutions/md-diff-redirect",
+   "frame_downloads": 8555
+  },
+  {
+   "stratum": "S3",
+   "rank": 3702,
+   "name": "mts88/github-control-center",
+   "frame_downloads": 8529
+  },
+  {
+   "stratum": "S3",
+   "rank": 3840,
+   "name": "PolyAPICorp/polyapi-vscode-extension",
+   "frame_downloads": 8210
+  },
+  {
+   "stratum": "S3",
+   "rank": 4017,
+   "name": "ComplYue/haskit-vscode",
+   "frame_downloads": 7808
+  },
+  {
+   "stratum": "S3",
+   "rank": 4673,
+   "name": "open-southeners/tusk-php",
+   "frame_downloads": 6676
+  },
+  {
+   "stratum": "S3",
+   "rank": 4711,
+   "name": "jigar-patel/OdooSnippets",
+   "frame_downloads": 6620
+  },
+  {
+   "stratum": "S4",
+   "rank": 5221,
+   "name": "EdwinKofler/vscode-hyperupcall-pack-themes",
+   "frame_downloads": 5955
+  },
+  {
+   "stratum": "S4",
+   "rank": 5339,
+   "name": "titanshield/titanshield-vscode",
+   "frame_downloads": 5805
+  },
+  {
+   "stratum": "S4",
+   "rank": 5507,
+   "name": "vshaxe/haxe-checkstyle",
+   "frame_downloads": 5589
+  },
+  {
+   "stratum": "S4",
+   "rank": 6939,
+   "name": "CatalystOps/catalystops",
+   "frame_downloads": 4132
+  },
+  {
+   "stratum": "S4",
+   "rank": 7951,
+   "name": "Mosaulse/suxiang-theme",
+   "frame_downloads": 3449
+  },
+  {
+   "stratum": "S4",
+   "rank": 8368,
+   "name": "erikchaupis/api-scope",
+   "frame_downloads": 3205
+  },
+  {
+   "stratum": "S4",
+   "rank": 10985,
+   "name": "FallenMax/smart-toc",
+   "frame_downloads": 2249
+  },
+  {
+   "stratum": "S4",
+   "rank": 11873,
+   "name": "mskelton/open-project",
+   "frame_downloads": 2033
+  },
+  {
+   "stratum": "S4",
+   "rank": 12124,
+   "name": "icyleaf/gatito-theme-fork",
+   "frame_downloads": 1978
+  },
+  {
+   "stratum": "S4",
+   "rank": 12674,
+   "name": "sentrik/sentrik",
+   "frame_downloads": 1863
+  },
+  {
+   "stratum": "S4",
+   "rank": 14274,
+   "name": "lautarograc/glitch-vsc",
+   "frame_downloads": 1506
+  },
+  {
+   "stratum": "S4",
+   "rank": 14667,
+   "name": "EternalAcademy/code-shelf",
+   "frame_downloads": 1428
+  }
+ ]
+}

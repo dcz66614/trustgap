@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trust-gap"
+version = "0.1.0"
+description = "Triage Open VSX extensions for missing Workspace Trust declarations"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+trust-gap = "trust_gap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

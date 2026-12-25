@@ -1,0 +1,3247 @@
+{
+ "seed": 7802,
+ "pool_sizes": {
+  "truly_unresolved": 345,
+  "declared": 108,
+  "codeless": 69
+ },
+ "cases": {
+  "truly_unresolved": [
+   {
+    "rank": 26,
+    "stratum": "S1",
+    "name": "ms-toolsai/jupyter-renderers",
+    "class": "truly_unresolved",
+    "version": "1.3.0",
+    "timestamp": "2025-07-09T03:58:11.238204Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Jupyter Notebook Renderers",
+    "description": "Renderers for Jupyter Notebooks (with plotly, vega, gif, png, svg, jpeg and other such outputs)",
+    "categories": [
+     "Other",
+     "Data Science",
+     "Machine Learning",
+     "Notebooks",
+     "Visualization"
+    ],
+    "main": "./out/extension_renderer/index.js",
+    "browser": "./out/extension_renderer/index.js",
+    "activation_events": [],
+    "contributes_keys": [
+     "notebookPreload",
+     "notebookRenderer"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.95.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 52,
+    "stratum": "S1",
+    "name": "posit/shiny",
+    "class": "truly_unresolved",
+    "version": "1.5.1",
+    "timestamp": "2026-11-18T16:19:28.396323Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Shiny",
+    "description": "Run and develop Shiny apps in Python or R.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:python",
+     "onLanguage:r",
+     "onUri"
+    ],
+    "contributes_keys": [
+     "chatParticipants",
+     "commands",
+     "configuration",
+     "menus",
+     "snippets"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.96.0",
+     "positron": "^2025.12.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 60,
+    "stratum": "S1",
+    "name": "Codeium/windsurfPyright",
+    "class": "truly_unresolved",
+    "version": "1.29.6",
+    "timestamp": "2026-05-28T01:29:22.804435Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Devin Pyright",
+    "description": "A language server for Python in Devin",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:python",
+     "workspaceContains:pyrightconfig.json",
+     "workspaceContains:pyproject.toml"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "configurationDefaults",
+     "jsonValidation",
+     "languages",
+     "menus",
+     "semanticTokenTypes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.99.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 68,
+    "stratum": "S1",
+    "name": "cweijan/vscode-office",
+    "class": "truly_unresolved",
+    "version": "4.2.3",
+    "timestamp": "2026-10-26T02:39:06.103876Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Office Viewer",
+    "description": "View word, excel, powerpoint files and using WYSIWYG editor for markdown.",
+    "categories": [
+     "Visualization",
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": "./out/extension.web.js",
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "customEditors",
+     "grammars",
+     "iconThemes",
+     "keybindings",
+     "languages",
+     "menus",
+     "snippets",
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.64.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 83,
+    "stratum": "S1",
+    "name": "Prisma/prisma-insider",
+    "class": "truly_unresolved",
+    "version": "31.13.1",
+    "timestamp": "2026-12-17T05:20:12.163553Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Prisma - Insider",
+    "description": "This is the Insider Build of the Prisma VS Code extension (only use it if you are also using the dev version of the CLI).",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:prisma",
+     "workspaceContains:**/*.prisma"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "grammars",
+     "languageModelTools",
+     "languages",
+     "menus",
+     "views",
+     "viewsContainers",
+     "viewsWelcome"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.104.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 89,
+    "stratum": "S1",
+    "name": "aryansudhir/cognispec",
+    "class": "truly_unresolved",
+    "version": "0.1.0",
+    "timestamp": "2026-09-13T16:55:43.986487Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Cognispec",
+    "description": "Design, validate, and export reproducible cognitive experiments from Cursor or VS Code.",
+    "categories": [
+     "Data Science",
+     "Visualization",
+     "Machine Learning"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onCommand:cognispec.createStudy",
+     "onCommand:cognispec.validateStudy",
+     "onCommand:cognispec.openStudy"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.85.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 117,
+    "stratum": "S2",
+    "name": "huijbzhou/githd",
+    "class": "truly_unresolved",
+    "version": "2.5.7",
+    "timestamp": "2026-07-03T11:35:52.006917Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Git History Diff",
+    "description": "View git history. View diff of committed files. View git blame info. View stash details.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./dist/extension",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "colors",
+     "commands",
+     "configuration",
+     "languages",
+     "menus",
+     "views",
+     "viewsContainers"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.91.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 139,
+    "stratum": "S2",
+    "name": "atlassian/atlascode",
+    "class": "truly_unresolved",
+    "version": "4.1.208",
+    "timestamp": "2026-12-08T00:13:24.459479Z",
+    "target_platform": "universal",
+    "pre_release": true,
+    "display_name": "Atlassian: Jira, Rovo Dev, Bitbucket",
+    "description": "Bringing the power of Jira, Rovo Dev, and Bitbucket to VS Code - With Atlassian for VS Code you can create and view issues, start work on issues, create pull requests, do code reviews, start builds, get build statuses and more!",
+    "categories": [
+     "Other"
+    ],
+    "main": "./build/extension/extension",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "keybindings",
+     "menus",
+     "views",
+     "viewsContainers",
+     "viewsWelcome"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.77.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 193,
+    "stratum": "S2",
+    "name": "tldraw-org/tldraw-vscode",
+    "class": "truly_unresolved",
+    "version": "2.435.13",
+    "timestamp": "2026-12-23T17:01:55.062666Z",
+    "target_platform": "universal",
+    "pre_release": true,
+    "display_name": "tldraw",
+    "description": "The tldraw extension for VS Code.",
+    "categories": [
+     "Visualization"
+    ],
+    "main": "./dist/web/extension.js",
+    "browser": "./dist/web/extension.js",
+    "activation_events": [],
+    "contributes_keys": [
+     "commands",
+     "customEditors",
+     "keybindings"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.96.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 288,
+    "stratum": "S2",
+    "name": "samuelcolvin/jinjahtml",
+    "class": "truly_unresolved",
+    "version": "0.21.0",
+    "timestamp": "2026-11-23T03:39:45.537126Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Better Jinja",
+    "description": "Syntax highlighting for jinja(2) including HTML, Markdown, YAML, Ruby and LaTeX templates",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": "./src/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:jinja-html"
+    ],
+    "contributes_keys": [
+     "breakpoints",
+     "grammars",
+     "htmlLanguageParticipants",
+     "languages",
+     "snippets"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.22.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 503,
+    "stratum": "S2",
+    "name": "jeanp413/open-remote-wsl",
+    "class": "truly_unresolved",
+    "version": "0.0.5",
+    "timestamp": "2025-04-06T04:27:21.961551Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Open Remote - WSL",
+    "description": "Open any folder in the Windows Subsystem for Linux (WSL).",
+    "categories": null,
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onCommand:openremotewsl.connect",
+     "onCommand:openremotewsl.connectInNewWindow",
+     "onCommand:openremotewsl.connectUsingDistro",
+     "onCommand:openremotewsl.connectUsingDistroInNewWindow",
+     "onCommand:openremotewsl.showLog",
+     "onResolveRemoteAuthority:wsl"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus",
+     "resourceLabelFormatters",
+     "views"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.70.2"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 505,
+    "stratum": "S2",
+    "name": "matt-rudge/auto-open-preview-panel",
+    "class": "truly_unresolved",
+    "version": "0.0.6",
+    "timestamp": "2021-07-27T08:07:31.705676Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Auto Open Preview Panel",
+    "description": "Opens a preview panel when markdown or asciidoc file is opened",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:markdown",
+     "onLanguage:asciidoc"
+    ],
+    "contributes_keys": [
+     "configuration"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.57.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 536,
+    "stratum": "S2",
+    "name": "tooltitudeteam/tooltitude-pb",
+    "class": "truly_unresolved",
+    "version": "1.31.6",
+    "timestamp": "2026-11-17T23:13:03.950241Z",
+    "target_platform": "darwin-arm64",
+    "pre_release": false,
+    "display_name": "TooltitudePb (for Protobuf / proto files)",
+    "description": "Support for protobuf / proto files",
+    "categories": [
+     "Programming Languages",
+     "Snippets",
+     "Formatters",
+     "Linters",
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "activationEvents",
+     "commands",
+     "configuration",
+     "grammars",
+     "languages",
+     "snippets"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.82.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 955,
+    "stratum": "S2",
+    "name": "sleistner/vscode-fileutils",
+    "class": "truly_unresolved",
+    "version": "3.10.3",
+    "timestamp": "2023-07-22T14:01:37.725214Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "File Utils",
+    "description": "A convenient way of creating, duplicating, moving, renaming and deleting files and directories.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onCommand:fileutils.renameFile",
+     "onCommand:fileutils.moveFile",
+     "onCommand:fileutils.duplicateFile",
+     "onCommand:fileutils.removeFile",
+     "onCommand:fileutils.newFile",
+     "onCommand:fileutils.newFileAtRoot"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.74.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 1585,
+    "stratum": "S3",
+    "name": "davidlday/languagetool-linter",
+    "class": "truly_unresolved",
+    "version": "0.25.8",
+    "timestamp": "2026-05-08T17:32:53.829255Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "LanguageTool Linter",
+    "description": "LanguageTool integration for VS Code.",
+    "categories": [
+     "Linters"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:plaintext",
+     "onLanguage:markdown",
+     "onLanguage:mdx",
+     "onLanguage:html"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.108.1"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 1810,
+    "stratum": "S3",
+    "name": "imgildev/vscode-auto-barrel",
+    "class": "truly_unresolved",
+    "version": "1.23.1",
+    "timestamp": "2026-05-02T02:39:38.468284Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Auto Barrel for VSCode",
+    "description": "\ud83d\udee2\ufe0f Automatically generate index files for your project.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:typescript",
+     "onLanguage:javascript"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "jsonValidation",
+     "menus",
+     "submenus"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.102.0",
+     "node": ">=22.15.1"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 2026,
+    "stratum": "S3",
+    "name": "BroadcomMFD/opsrexx-language-support",
+    "class": "truly_unresolved",
+    "version": "0.10.6",
+    "timestamp": "2026-10-20T18:22:00.532143Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "OPS/REXX Language Support",
+    "description": "Code4z language support extension which provides features for OPS/REXX code and the ability to run selected commands on an OPS/MVS Subsystem.",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": "./client/out/extension.js",
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "activationEvents",
+     "capabilities",
+     "commands",
+     "configuration",
+     "configurationDefaults",
+     "grammars",
+     "keybindings",
+     "languages",
+     "menus",
+     "semanticTokenScopes",
+     "snippets",
+     "submenus",
+     "views",
+     "viewsContainers"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.105.1"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 2679,
+    "stratum": "S3",
+    "name": "deepakgupta191199/save-commands",
+    "class": "truly_unresolved",
+    "version": "1.2.0",
+    "timestamp": "2026-02-01T05:47:04.192057Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Save Commands",
+    "description": "Simple VSCode Extension to save and execute terminal commands.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus",
+     "views"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.74.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 2723,
+    "stratum": "S3",
+    "name": "EddieDover/gdscript-formatter-linter",
+    "class": "truly_unresolved",
+    "version": "1.4.3",
+    "timestamp": "2025-07-08T21:10:10.072344Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "GDScript Formatter & Linter",
+    "description": "Godot Formatter and Linter",
+    "categories": [
+     "Formatters"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:gdscript"
+    ],
+    "contributes_keys": [
+     "configuration",
+     "languages"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.53.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 3299,
+    "stratum": "S3",
+    "name": "zstings/claude-code-zh-cn",
+    "class": "truly_unresolved",
+    "version": "2.1.8",
+    "timestamp": "2026-12-24T10:09:14.111423Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "[\u975e\u5b98\u65b9] Claude Code for VS Code \u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u5305",
+    "description": "\u975e\u5b98\u65b9\u7684 Claude Code for VS Code \u63d2\u4ef6\u7684\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u63d2\u4ef6",
+    "categories": [
+     "Language Packs",
+     "AI",
+     "Chat",
+     "Other"
+    ],
+    "main": "./extension.js",
+    "browser": null,
+    "activation_events": [
+     "*"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.94.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 3333,
+    "stratum": "S3",
+    "name": "slevesque/vscode-3dviewer",
+    "class": "truly_unresolved",
+    "version": "0.2.2",
+    "timestamp": "2021-10-13T04:33:21.156252Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "3D Viewer for VSCode",
+    "description": "Preview 3D models in VSCode",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension",
+    "browser": null,
+    "activation_events": [
+     "onCustomEditor:3dviewer.viewer",
+     "onCustomEditor:3dviewer.editor"
+    ],
+    "contributes_keys": [
+     "configuration",
+     "customEditors"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.49.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 3406,
+    "stratum": "S3",
+    "name": "pierre-payen/jira-quick-info",
+    "class": "truly_unresolved",
+    "version": "0.2.2",
+    "timestamp": "2026-10-05T07:59:46.809186Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "JIRA Quick Info",
+    "description": "Get JIRA's summary, status and owner in the status bar",
+    "categories": [
+     "Other"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished",
+     "onCommand:jira-quick-info.changeIssue",
+     "onCommand:jira-quick-info.removeThumbnails",
+     "onCommand:jira-quick-info.openIssueInBrowser",
+     "onCommand:jira-quick-info.setPaths",
+     "onCommand:jira-quick-info.setTokenPath"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.91.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 4167,
+    "stratum": "S3",
+    "name": "AssetToolLabs/mesh-viewer-vscode",
+    "class": "truly_unresolved",
+    "version": "0.7.0",
+    "timestamp": "2026-12-23T23:03:21.114593Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "3D Mesh Viewer",
+    "description": "View and inspect 3D meshes (OBJ, FBX, GLB/GLTF, STL, PLY, DAE, 3DS, USD/USDA/USDC/USDZ, 3MF, VRML, and more) and Gaussian splats (SPZ, SPLAT, KSPLAT, SOG) directly inside VS Code.",
+    "categories": [
+     "Visualization",
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "customEditors",
+     "menus"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.85.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 4344,
+    "stratum": "S3",
+    "name": "simplicitesoftware/simplicite-vscode-tools",
+    "class": "truly_unresolved",
+    "version": "2.0.5",
+    "timestamp": "2026-05-04T16:23:20.433259Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Simplicite VSCode tools",
+    "description": "Simplicite low code platform tools to make life easier for designers in an IDE environment",
+    "categories": [
+     "Snippets",
+     "Other"
+    ],
+    "main": null,
+    "browser": "./dist/web/extension.js",
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "keybindings",
+     "menus",
+     "snippets",
+     "taskDefinitions",
+     "views",
+     "viewsWelcome"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.100.0",
+     "node": ">=18"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": true,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 4637,
+    "stratum": "S3",
+    "name": "Omlet/omlet-vscode-extension",
+    "class": "truly_unresolved",
+    "version": "1.1.7",
+    "timestamp": "2025-04-02T10:05:42.293323Z",
+    "target_platform": "darwin-arm64",
+    "pre_release": false,
+    "display_name": "Omlet for VS Code",
+    "description": "Analyze how and where components (and their props) are used, right inside your editor",
+    "categories": [
+     "Programming Languages",
+     "Snippets",
+     "Linters",
+     "Visualization",
+     "Data Science"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onWebviewPanel:omletDependencyTree",
+     "workspaceContains:**/*.{jsx,tsx}"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus",
+     "views",
+     "viewsContainers",
+     "viewsWelcome"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.94.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 5307,
+    "stratum": "S4",
+    "name": "genius257/autoit",
+    "class": "truly_unresolved",
+    "version": "1.11.0",
+    "timestamp": "2026-12-04T21:57:17.503856Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "AutoIt",
+    "description": "Syntax highlighting for AutoIt2 and AutoIt3",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": null,
+    "browser": "./client/dist/main",
+    "activation_events": [
+     "onLanguage:au3"
+    ],
+    "contributes_keys": [
+     "configuration",
+     "configurationDefaultsz",
+     "grammars",
+     "languages",
+     "snippets"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.61.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": true,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 6236,
+    "stratum": "S4",
+    "name": "jimeh/better-markdown-preview",
+    "class": "truly_unresolved",
+    "version": "1.3.3",
+    "timestamp": "2026-09-03T21:21:44.225429Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Better Markdown Preview",
+    "description": "A better, theme-aware Markdown preview for Visual Studio Code.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./dist/node/extension.js",
+    "browser": "./dist/web/extension.js",
+    "activation_events": [],
+    "contributes_keys": [
+     "configuration",
+     "markdown.markdownItPlugins",
+     "markdown.previewScripts",
+     "markdown.previewStyles"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.125.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 6569,
+    "stratum": "S4",
+    "name": "VladyslavVitko/ai-token-cost-tracker",
+    "class": "truly_unresolved",
+    "version": "1.2.0",
+    "timestamp": "2026-12-22T13:21:26.459878Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "AI Token & Cost Tracker",
+    "description": "Local-first AI token & cost tracker for VS Code, Cursor, Antigravity, Copilot, Claude Code, Codex & Cline. Multi-provider LLM proxy (Gemini, Claude, OpenAI, OpenRouter, Ollama) with $0 plan isolation & budget guards.",
+    "categories": [
+     "Machine Learning",
+     "Visualization",
+     "Other"
+    ],
+    "main": "./extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.85.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 9038,
+    "stratum": "S4",
+    "name": "chicoff/mapfile",
+    "class": "truly_unresolved",
+    "version": "0.4.5",
+    "timestamp": "2025-04-15T20:45:16.949207Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Mapfile Syntax",
+    "description": "Colors for UMN Mapserver configuration files",
+    "categories": [
+     "Programming Languages",
+     "Language Packs",
+     "Formatters",
+     "Snippets",
+     "Data Science",
+     "Visualization"
+    ],
+    "main": "./extension.js",
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "configurationDefaults",
+     "grammars",
+     "languages",
+     "snippets"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.75.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 9668,
+    "stratum": "S4",
+    "name": "carlosperate/bbcmicrobit-micropython",
+    "class": "truly_unresolved",
+    "version": "0.6.1",
+    "timestamp": "2026-12-03T23:50:55.367167Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "BBC micro:bit MicroPython",
+    "description": "Build and flash a MicroPython project to a BBC micro:bit, and connect to the device serial and REPL.",
+    "categories": [
+     "Education",
+     "Other"
+    ],
+    "main": "./dist/node.js",
+    "browser": "./dist/browser.js",
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus",
+     "views",
+     "viewsContainers",
+     "viewsWelcome"
+    ],
+    "extension_pack": [
+     "eclipse-cdt.serial-monitor",
+     "carlosperate.micropython-lsp"
+    ],
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.103.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 10130,
+    "stratum": "S4",
+    "name": "sachinhg/knowledge-bank-mcp",
+    "class": "truly_unresolved",
+    "version": "1.2.5",
+    "timestamp": "2025-09-22T14:04:06.759371Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Knowledge Bank MCP",
+    "description": "Self-contained personal coding knowledge companion with automatic setup - preserves AI conversations and builds your searchable knowledge base",
+    "categories": [
+     "Other",
+     "Snippets",
+     "Machine Learning",
+     "AI"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished",
+     "onCommand:knowledge-bank.openPanel",
+     "onCommand:knowledge-bank.saveKnowledge",
+     "onCommand:knowledge-bank.searchKnowledge"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "keybindings",
+     "menus",
+     "views",
+     "viewsContainers"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.60.0",
+     "cursor": "^0.40.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 10305,
+    "stratum": "S4",
+    "name": "paneherd/usage-meter",
+    "class": "truly_unresolved",
+    "version": "0.2.6",
+    "timestamp": "2026-12-03T15:13:58.592771Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Codex Usage & Claude Code Usage Meter",
+    "description": "Your Codex and Claude Code usage limits (5-hour and weekly) in the status bar, with reset times and a warning before you run out. Reads local files only; no account, no telemetry.",
+    "categories": [
+     "AI",
+     "Other"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.95.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 10917,
+    "stratum": "S4",
+    "name": "riturajshakti/telegraph-rest-api-client",
+    "class": "truly_unresolved",
+    "version": "0.3.1",
+    "timestamp": "2026-11-27T16:42:03.447731Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Telegraph REST API Client",
+    "description": "Lightweight offline REST API client for VS Code. Test HTTP, REST and GraphQL APIs with collections, environments and .env support. A free, open-source Postman and Thunder Client alternative \u2014 no account, no cloud, no limits.",
+    "categories": [
+     "Testing",
+     "Debuggers",
+     "Other"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "keybindings",
+     "menus",
+     "views",
+     "viewsContainers"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.78.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 11534,
+    "stratum": "S4",
+    "name": "Pascal-D/dogescript-vscode",
+    "class": "truly_unresolved",
+    "version": "0.0.44",
+    "timestamp": "2024-02-28T23:22:45.870527Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Doge for VSCode",
+    "description": "",
+    "categories": null,
+    "main": "./main.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:doge"
+    ],
+    "contributes_keys": [
+     "commands",
+     "grammars",
+     "languages"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.82.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 11814,
+    "stratum": "S4",
+    "name": "tlgkccampbell/code-ca65",
+    "class": "truly_unresolved",
+    "version": "1.2.7",
+    "timestamp": "2025-08-22T23:38:29.387569Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "ca65 Macro Assembler Language Support (6502/65816)",
+    "description": "Provides language support for the ca65 macro assembler.",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:ca65"
+    ],
+    "contributes_keys": [
+     "grammars",
+     "languages",
+     "problemMatchers",
+     "taskDefinitions"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.43.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 12867,
+    "stratum": "S4",
+    "name": "ShiboDing/vibe-signal",
+    "class": "truly_unresolved",
+    "version": "0.1.7",
+    "timestamp": "2026-07-17T00:08:37.657386Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Vibe Signal",
+    "description": "Keep your AI coding agent connected to your Apple Watch and iPhone.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished",
+     "onView:agentpulse.sidebar",
+     "onCommand:agentpulse.toggle",
+     "onCommand:agentpulse.focusSidebar"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "views",
+     "viewsContainers"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.85.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 13474,
+    "stratum": "S4",
+    "name": "devcut/devcut-for-vscode",
+    "class": "truly_unresolved",
+    "version": "0.2.1",
+    "timestamp": "2026-09-20T20:47:41.000181Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "DevCut: Earn While You Build",
+    "description": "Shows a sponsored line in your status bar while you wait on builds, installs, and tests. You get a share of the revenue.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.93.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 14395,
+    "stratum": "S4",
+    "name": "catalystproject/catalyst-evidence-graph",
+    "class": "truly_unresolved",
+    "version": "0.2.0",
+    "timestamp": "2026-10-04T23:53:44.873421Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Catalyst Evidence Graph",
+    "description": "Findings on what compounds, supplements and nutrients do in the body, for Copilot agent mode: each with the strength of its evidence, the quoted sentence, the paper and a permalink.",
+    "categories": [
+     "AI",
+     "Chat",
+     "Data Science",
+     "Other"
+    ],
+    "main": "./extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "mcpServerDefinitionProviders"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.101.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 14863,
+    "stratum": "S4",
+    "name": "AikidoSecurity/aikido-endpoint-test",
+    "class": "truly_unresolved",
+    "version": "0.0.1",
+    "timestamp": "2026-03-12T16:07:27.977208Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Aikido Endpoint Test",
+    "description": "An empty vscode extension that was created to test Aikido Endpoint. This doesn't contain actual malware, but is listed in Aikido's malware database to facilitate testing.",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "commands"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.83.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 14993,
+    "stratum": "S4",
+    "name": "vertexdata/adaptive-k-toolkit",
+    "class": "truly_unresolved",
+    "version": "0.1.0",
+    "timestamp": "2026-01-16T20:13:43.745563Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Adaptive-K Toolkit",
+    "description": "MoE cost estimation, entropy analysis, and Adaptive-K routing tools for LLM developers",
+    "categories": [
+     "Machine Learning",
+     "Other",
+     "Snippets"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:python",
+     "onLanguage:typescript",
+     "onLanguage:javascript"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus",
+     "snippets",
+     "views",
+     "viewsContainers"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.85.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   }
+  ],
+  "declared": [
+   {
+    "rank": 8,
+    "stratum": "S1",
+    "name": "devsense/composer-php-vscode",
+    "class": "declared_true",
+    "version": "1.76.19673",
+    "timestamp": "2026-12-17T19:11:51.854611Z",
+    "target_platform": "universal",
+    "pre_release": true,
+    "display_name": "Composer",
+    "description": "All-in-One composer integration, quick actions, commands, automatic installation, tasks, code lenses, diagnostics, and composer.json IntelliSense.",
+    "categories": [
+     "Programming Languages",
+     "Snippets",
+     "Linters",
+     "Other",
+     "Visualization"
+    ],
+    "main": "./out/src/extension",
+    "browser": null,
+    "activation_events": [
+     "workspaceContains:composer.json"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "debuggers",
+     "jsonValidation",
+     "keybindings",
+     "languages",
+     "taskDefinitions",
+     "walkthroughs"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "virtualWorkspaces": {
+      "supported": "limited",
+      "description": "%capabilities.virtualWorkspaces.description%"
+     },
+     "untrustedWorkspaces": {
+      "supported": true,
+      "description": "%capabilities.untrustedWorkspaces.description%"
+     }
+    },
+    "engines": {
+     "vscode": "^1.63.1",
+     "node": "^8.11.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 40,
+    "stratum": "S1",
+    "name": "Dart-Code/flutter",
+    "class": "declared_false",
+    "version": "3.151.20261218",
+    "timestamp": "2026-12-18T10:56:11.532794Z",
+    "target_platform": "universal",
+    "pre_release": true,
+    "display_name": "Flutter",
+    "description": "Flutter support and debugger for Visual Studio Code.",
+    "categories": [
+     "Programming Languages",
+     "Snippets",
+     "Linters",
+     "Formatters",
+     "Debuggers"
+    ],
+    "main": "./out/dist/extension",
+    "browser": null,
+    "activation_events": [
+     "onUri"
+    ],
+    "contributes_keys": [
+     "commands"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "virtualWorkspaces": {
+      "supported": "limited",
+      "description": "Some functionality may be limited for remote files in virtual workspaces."
+     },
+     "untrustedWorkspaces": {
+      "supported": false
+     }
+    },
+    "engines": {
+     "vscode": "^1.101.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 47,
+    "stratum": "S1",
+    "name": "Google/geminicodeassist",
+    "class": "declared_limited",
+    "version": "2.113.0",
+    "timestamp": "2026-12-10T20:28:08.460008Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Gemini Code Assist",
+    "description": "AI-assisted development powered by Gemini",
+    "categories": [
+     "AI",
+     "Programming Languages",
+     "Machine Learning",
+     "Chat"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "configurationDefaults",
+     "grammars",
+     "icons",
+     "keybindings",
+     "languages",
+     "menus",
+     "submenus",
+     "views",
+     "viewsContainers"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "Some settings are restricted when using untrusted workspaces.",
+      "restrictedConfigurations": [
+       "geminicodeassist.agentYoloMode",
+       "geminicodeassist.cloudCodeEndpoint",
+       "cloudcode.duetAI.endpoint",
+       "geminicodeassist.updateChannel",
+       "geminicodeassist.agent.additionalTrustedCertificates",
+       "geminicodeassist.agent.allowedRoot"
+      ]
+     }
+    },
+    "engines": {
+     "vscode": "^1.97.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 53,
+    "stratum": "S1",
+    "name": "ms-vscode/js-debug",
+    "class": "declared_limited",
+    "version": "1.151.0",
+    "timestamp": "2026-12-14T03:34:14.836416Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "JavaScript Debugger",
+    "description": "An extension for debugging Node.js programs and Chrome.",
+    "categories": [
+     "Debuggers"
+    ],
+    "main": "./src/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onDebugDynamicConfigurations",
+     "onDebugInitialConfigurations",
+     "onFileSystem:jsDebugNetworkFs",
+     "onDebugResolve:pwa-node",
+     "onDebugResolve:node-terminal",
+     "onDebugResolve:pwa-extensionHost"
+    ],
+    "contributes_keys": [
+     "breakpoints",
+     "commands",
+     "configuration",
+     "debuggers",
+     "grammars",
+     "keybindings",
+     "languages",
+     "menus",
+     "terminal",
+     "views",
+     "viewsWelcome"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "virtualWorkspaces": false,
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "%workspaceTrust.description%"
+     }
+    },
+    "engines": {
+     "vscode": "^1.80.0",
+     "node": ">=10"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 79,
+    "stratum": "S1",
+    "name": "ms-vscode/js-debug-companion",
+    "class": "declared_true",
+    "version": "1.1.3",
+    "timestamp": "2024-07-25T03:43:46.926864Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "JavaScript Debugger Companion Extension",
+    "description": "Companion extension to js-debug that provides capability for remote debugging",
+    "categories": [
+     "Other"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onCommand:js-debug-companion.launchAndAttach",
+     "onCommand:js-debug-companion.kill",
+     "onCommand:js-debug-companion.launch",
+     "onCommand:js-debug-companion.defaultBrowser"
+    ],
+    "contributes_keys": [],
+    "extension_pack": null,
+    "capabilities": {
+     "virtualWorkspaces": false,
+     "untrustedWorkspaces": {
+      "supported": true
+     }
+    },
+    "engines": {
+     "vscode": "^1.90.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 84,
+    "stratum": "S1",
+    "name": "vscodevim/vim",
+    "class": "declared_true",
+    "version": "1.33.1",
+    "timestamp": "2026-12-01T01:24:38.391180Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Vim",
+    "description": "Vim emulation for Visual Studio Code",
+    "categories": [
+     "Other",
+     "Keymaps"
+    ],
+    "main": "./dist/extension",
+    "browser": "./dist/extensionWeb",
+    "activation_events": [
+     "onStartupFinished",
+     "onCommand:type"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "grammars",
+     "keybindings",
+     "languages"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": true
+     },
+     "virtualWorkspaces": true
+    },
+    "engines": {
+     "vscode": "^1.90.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 87,
+    "stratum": "S1",
+    "name": "DavidAnson/vscode-markdownlint",
+    "class": "declared_limited",
+    "version": "0.63.1",
+    "timestamp": "2026-11-26T03:19:24.401736Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "markdownlint",
+    "description": "Markdown linting and style checking for Visual Studio Code",
+    "categories": [
+     "Linters",
+     "Formatters"
+    ],
+    "main": "./bundle.js",
+    "browser": "./bundle.web.js",
+    "activation_events": [
+     "onLanguage:chatagent",
+     "onLanguage:instructions",
+     "onLanguage:markdown",
+     "onLanguage:prompt",
+     "onLanguage:skill"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "jsonValidation",
+     "menus",
+     "problemMatchers",
+     "snippets",
+     "taskDefinitions",
+     "yamlValidation"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "In untrusted workspaces, JavaScript is blocked for custom rules, markdown-it plugins, and configuration files."
+     },
+     "virtualWorkspaces": {
+      "supported": "limited",
+      "description": "In virtual workspaces, JavaScript is blocked for custom rules, markdown-it plugins, and configuration files."
+     }
+    },
+    "engines": {
+     "vscode": "^1.97.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 138,
+    "stratum": "S2",
+    "name": "ecmel/vscode-html-css",
+    "class": "declared_false",
+    "version": "2.1.0",
+    "timestamp": "2026-11-23T03:21:40.409714Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "HTML CSS Support",
+    "description": "CSS Intellisense for HTML",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": false
+     },
+     "virtualWorkspaces": true
+    },
+    "engines": {
+     "vscode": "^1.103.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 372,
+    "stratum": "S2",
+    "name": "vscode/search-result",
+    "class": "declared_true",
+    "version": "1.95.3",
+    "timestamp": "2024-12-10T11:10:12.778267Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Search Result (built-in)",
+    "description": "Provides syntax highlighting and language features for tabbed search results.",
+    "categories": null,
+    "main": "./dist/extension.js",
+    "browser": "./dist/extension.js",
+    "activation_events": [
+     "onLanguage:search-result"
+    ],
+    "contributes_keys": [
+     "configurationDefaults",
+     "grammars",
+     "languages"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "virtualWorkspaces": true,
+     "untrustedWorkspaces": {
+      "supported": true
+     }
+    },
+    "engines": {
+     "vscode": "^1.39.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 447,
+    "stratum": "S2",
+    "name": "ubugeeei/vize",
+    "class": "declared_limited",
+    "version": "0.935.0",
+    "timestamp": "2026-12-24T13:36:23.344022Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Vize",
+    "description": "Vue Language Support powered by Vize - A high-performance language server for Vue SFC",
+    "categories": [
+     "Formatters",
+     "Linters",
+     "Programming Languages"
+    ],
+    "main": "./dist/extension.cjs",
+    "browser": null,
+    "activation_events": [
+     "onCommand:vize.disable",
+     "onCommand:vize.enableLintOnlyProfile",
+     "onCommand:vize.enableRecommendedProfile",
+     "onCommand:vize.findReferences",
+     "onCommand:vize.restartServer",
+     "onCommand:vize.selectServerPath"
+    ],
+    "contributes_keys": [
+     "colors",
+     "commands",
+     "configuration",
+     "configurationDefaults",
+     "grammars",
+     "languages",
+     "menus",
+     "semanticTokenModifiers",
+     "semanticTokenTypes",
+     "typescriptServerPlugins"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "The Vize language server evaluates the project's Vite config and runs the project's TypeScript runtime, so it does not start in Restricted Mode. Syntax highlighting and language configuration stay available; diagnostics, completion, navigation, formatting and the other language server features turn on once the workspace is trusted.",
+      "restrictedConfigurations": [
+       "vize.serverPath"
+      ]
+     }
+    },
+    "engines": {
+     "vscode": "^1.75.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 605,
+    "stratum": "S2",
+    "name": "git-brain/git-brain",
+    "class": "declared_limited",
+    "version": "0.0.50",
+    "timestamp": "2026-09-30T13:15:54.509666Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Git Brain",
+    "description": "git-brain is the JetBrains-grade Git UI for VS Code and Cursor - featuring quiet high-density line blame, 3-way merge conflict surgery, and parallel worktrees - backed by a local MCP server that gives AI coding agents deterministic git history context.",
+    "categories": [
+     "SCM Providers",
+     "Visualization",
+     "AI",
+     "Machine Learning"
+    ],
+    "main": "./out/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished",
+     "onView:gitBrain.log",
+     "onView:gitBrain.worktrees",
+     "onView:gitBrain.commitDetails",
+     "onView:gitBrain.activityView"
+    ],
+    "contributes_keys": [
+     "colors",
+     "commands",
+     "configuration",
+     "keybindings",
+     "mcpServerDefinitionProviders",
+     "menus",
+     "submenus",
+     "views",
+     "viewsContainers",
+     "walkthroughs"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "Git Brain can inspect repositories in Restricted Mode, but interactive rebase is blocked because Git hooks may execute repository code."
+     }
+    },
+    "engines": {
+     "vscode": ">=1.90.0",
+     "node": ">=20.9.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 647,
+    "stratum": "S2",
+    "name": "milleniumdawnmodteam/cwtools-md-edition",
+    "class": "declared_false",
+    "version": "4.2.0",
+    "timestamp": "2026-12-22T04:18:34.049046Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "%extension.displayName%",
+    "description": "%extension.description%",
+    "categories": [
+     "Programming Languages",
+     "Linters"
+    ],
+    "main": "./bin/client/extension/extension.js",
+    "browser": null,
+    "activation_events": [
+     "workspaceContains:descriptor.mod",
+     "onWebviewPanel:cwtools-graph"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "configurationDefaults",
+     "grammars",
+     "languages",
+     "menus",
+     "snippets",
+     "themes",
+     "views"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": false,
+      "description": "%capabilities.untrustedWorkspaces.description%"
+     },
+     "virtualWorkspaces": {
+      "supported": false,
+      "description": "%capabilities.virtualWorkspaces.description%"
+     }
+    },
+    "engines": {
+     "vscode": "^1.91.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 840,
+    "stratum": "S2",
+    "name": "luma/jupyter",
+    "class": "declared_limited",
+    "version": "2022.3.108",
+    "timestamp": "2022-03-26T11:57:59.716110Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Jupyter",
+    "description": "Jupyter notebook support, interactive programming and computing that supports Intellisense, debugging and more.",
+    "categories": [
+     "Programming Languages",
+     "Other",
+     "Extension Packs",
+     "Data Science",
+     "Machine Learning",
+     "Notebooks",
+     "Visualization"
+    ],
+    "main": "./out/client/extension",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:python",
+     "onLanguage:jupyter",
+     "onCommand:jupyter.viewOutput",
+     "onCommand:jupyter.export",
+     "onCommand:jupyter.exportAsPythonScript",
+     "onCommand:jupyter.exportToHTML"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "debuggers",
+     "keybindings",
+     "languages",
+     "menus",
+     "notebookRenderer",
+     "views",
+     "viewsContainers",
+     "walkthroughs"
+    ],
+    "extension_pack": [
+     "ms-toolsai.jupyter-keymap",
+     "ms-toolsai.jupyter-renderers"
+    ],
+    "capabilities": {
+     "virtualWorkspaces": true,
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "Execution of cells in Interactive Window and Notebooks is not supported in untrusted workspaces."
+     }
+    },
+    "engines": {
+     "vscode": "^1.64.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 1907,
+    "stratum": "S3",
+    "name": "the0807/git-graph-plus",
+    "class": "declared_false",
+    "version": "1.1.1",
+    "timestamp": "2026-12-22T14:36:16.962194Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Git Graph Plus",
+    "description": "A modern, full-featured Git GUI for VS Code",
+    "categories": [
+     "SCM Providers",
+     "Visualization"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished",
+     "onWebviewPanel:gitGraphPlus"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus",
+     "views",
+     "viewsWelcome"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "virtualWorkspaces": {
+      "supported": false,
+      "description": "Git Graph Plus runs the git CLI against a local working tree, which virtual workspaces do not have."
+     },
+     "untrustedWorkspaces": {
+      "supported": false,
+      "description": "Git Graph Plus runs git in the workspace, and git can execute hooks and commands from the repository configuration."
+     }
+    },
+    "engines": {
+     "vscode": "^1.86.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 3470,
+    "stratum": "S3",
+    "name": "champrep/champrep-ai",
+    "class": "declared_limited",
+    "version": "0.5.25",
+    "timestamp": "2026-12-20T06:04:48.120912Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Eve AI",
+    "description": "Eve AI (formerly CHAMPREP AI) is the coding agent by CHAMPREP, built into CHAMPREP Vortex. Sign in with your browser and chat about your code.",
+    "categories": [
+     "AI",
+     "Chat",
+     "Programming Languages"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished",
+     "onView:champrepAi.chat",
+     "onWebviewPanel:eveAi.chatPanel",
+     "onAuthenticationRequest:champrep"
+    ],
+    "contributes_keys": [
+     "authentication",
+     "commands",
+     "configuration",
+     "keybindings",
+     "menus",
+     "views",
+     "viewsContainers",
+     "viewsWelcome",
+     "walkthroughs"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "virtualWorkspaces": false,
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "In a workspace you have not trusted, Eve can chat but cannot read or edit your files.",
+      "restrictedConfigurations": [
+       "champrepAi.apiUrl",
+       "champrepAi.environment",
+       "champrepAi.cliPath",
+       "champrepAi.model"
+      ]
+     }
+    },
+    "engines": {
+     "vscode": "^1.106.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 7412,
+    "stratum": "S4",
+    "name": "RobinBakshi/agentdeck",
+    "class": "declared_true",
+    "version": "1.4.0",
+    "timestamp": "2026-11-20T23:38:04.036675Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Pulsar: AI Agent Remote",
+    "description": "14 days free (no card) \u00b7 60 days free Android beta \u00b7 1-Click Cloud Sync (GitHub Codespaces Free + Managed Cloud Box). Control Antigravity (IDE & Headless/Cloud CLI), Codex, Claude Code, Copilot, Cursor, ACP & Jules from iPhone, iPad & Android.",
+    "categories": [
+     "AI",
+     "Other"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": true,
+      "description": "Pulsar never runs code from your project; it only relays your Antigravity agent to your phone, so it works in Restricted Mode too."
+     },
+     "virtualWorkspaces": true
+    },
+    "engines": {
+     "vscode": "^1.90.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 11082,
+    "stratum": "S4",
+    "name": "VKrishna04/dev-prune",
+    "class": "declared_limited",
+    "version": "0.5.0",
+    "timestamp": "2026-09-03T18:09:57.705597Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "dev-prune",
+    "description": "Validation, autocomplete and hover docs for .devprune.json, plus a status bar showing reclaimable disk space \u2014 for dev-prune (devp), the lockfile-verified cleaner that reclaims disk space from node_modules, .venv, target, vendor and other rebuildable dependency folders in idle Git repositories.",
+    "categories": [
+     "Linters",
+     "Other"
+    ],
+    "main": "./extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "icons",
+     "jsonValidation"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "virtualWorkspaces": {
+      "supported": "limited",
+      "description": "Schema validation for .devprune.json works everywhere. The status bar and the palette commands spawn the local devp CLI, which needs a real file system, so they stay off in virtual workspaces."
+     },
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "Schema validation works everywhere. The status bar, the palette commands and the check that devp is installed only run once the workspace is trusted, because they invoke the devp CLI."
+     }
+    },
+    "engines": {
+     "vscode": "^1.85.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 11918,
+    "stratum": "S4",
+    "name": "frunoob/ankimini",
+    "class": "declared_true",
+    "version": "2.0.3",
+    "timestamp": "2025-12-10T02:55:13.491564Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Anki Mini",
+    "description": "base on anki-sidebar",
+    "categories": [
+     "Other"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "keybindings",
+     "menus",
+     "views"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": true,
+      "description": "Anki can function within an untrusted workspace."
+     }
+    },
+    "engines": {
+     "vscode": "^1.78.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 13947,
+    "stratum": "S4",
+    "name": "studiohaze/lispex",
+    "class": "declared_false",
+    "version": "0.3.1",
+    "timestamp": "2026-11-04T17:06:18.069478Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Lispex",
+    "description": "Lispex errors as you type, formatting, symbols, definitions, and built-in completion and hover.",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": "./dist/extension.js",
+    "browser": null,
+    "activation_events": [
+     "onLanguage:lispex"
+    ],
+    "contributes_keys": [
+     "configuration",
+     "grammars",
+     "languages"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": false
+     },
+     "virtualWorkspaces": {
+      "supported": false
+     }
+    },
+    "engines": {
+     "vscode": "^1.75.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 14620,
+    "stratum": "S4",
+    "name": "kftcda/rigswig",
+    "class": "declared_limited",
+    "version": "0.2.0",
+    "timestamp": "2026-11-11T00:16:06.499902Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "rigswig",
+    "description": "What a coding-agent session in this repo loads, and where each piece came from \u2014 the rigswig CLI in your editor.",
+    "categories": [
+     "Other",
+     "Visualization"
+    ],
+    "main": "./extension.js",
+    "browser": null,
+    "activation_events": [
+     "onStartupFinished"
+    ],
+    "contributes_keys": [
+     "commands",
+     "configuration",
+     "menus",
+     "views",
+     "viewsContainers",
+     "viewsWelcome"
+    ],
+    "extension_pack": null,
+    "capabilities": {
+     "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "In Restricted Mode the workspace cannot choose which rigswig binary runs: rigswig.executablePath is read from your user settings only.",
+      "restrictedConfigurations": [
+       "rigswig.executablePath"
+      ]
+     },
+     "virtualWorkspaces": {
+      "supported": false,
+      "description": "rigswig reads the files on disk, so a virtual workspace has nothing for it to read."
+     }
+    },
+    "engines": {
+     "vscode": "^1.90.0"
+    },
+    "result_flags": {
+     "code_bearing": true,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   }
+  ],
+  "codeless": [
+   {
+    "rank": 23,
+    "stratum": "S1",
+    "name": "EricSia/pythonsnippets3",
+    "class": "codeless",
+    "version": "3.3.18",
+    "timestamp": "2023-08-20T04:57:09.789970Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Python Snippets 3",
+    "description": "New auto suggestion for Python updated in 2023",
+    "categories": [
+     "Snippets",
+     "Extension Packs",
+     "Data Science",
+     "Machine Learning",
+     "Education",
+     "Testing",
+     "Other"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "snippets"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.8.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 94,
+    "stratum": "S1",
+    "name": "MS-CEINTL/vscode-language-pack-ja",
+    "class": "codeless",
+    "version": "1.148.0",
+    "timestamp": "2026-12-04T03:29:04.121267Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Japanese Language Pack for Visual Studio Code",
+    "description": "Language pack extension for Japanese",
+    "categories": [
+     "Language Packs"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "localizations"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.148.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 180,
+    "stratum": "S2",
+    "name": "MS-CEINTL/vscode-language-pack-ko",
+    "class": "codeless",
+    "version": "1.148.0",
+    "timestamp": "2026-12-04T03:29:26.183155Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Korean Language Pack for Visual Studio Code",
+    "description": "Language pack extension for Korean",
+    "categories": [
+     "Language Packs"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "localizations"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.148.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 218,
+    "stratum": "S2",
+    "name": "ms-vscode/cpptools-themes",
+    "class": "codeless",
+    "version": "2.0.0",
+    "timestamp": "2026-02-25T08:40:05.986746Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "C/C++ Themes",
+    "description": "UI Themes for C/C++ extension.",
+    "categories": [
+     "Themes"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.30.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 295,
+    "stratum": "S2",
+    "name": "vscode/make",
+    "class": "codeless",
+    "version": "1.95.3",
+    "timestamp": "2024-12-10T11:10:07.139662Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Make Language Basics (built-in)",
+    "description": "Provides syntax highlighting and bracket matching in Make files.",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "configurationDefaults",
+     "grammars",
+     "languages"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "*"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 310,
+    "stratum": "S2",
+    "name": "REditorSupport/r-syntax",
+    "class": "codeless",
+    "version": "0.1.5",
+    "timestamp": "2026-10-22T18:28:10.217842Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "R Syntax",
+    "description": "R Synxtax Highlight for Visual Studio Code",
+    "categories": [
+     "Programming Languages"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "grammars",
+     "languages"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.90.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 373,
+    "stratum": "S2",
+    "name": "bpruitt-goddard/mermaid-markdown-syntax-highlighting",
+    "class": "codeless",
+    "version": "1.8.1",
+    "timestamp": "2026-05-26T04:37:05.982108Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Mermaid Markdown Syntax Highlighting",
+    "description": "Markdown syntax support for the Mermaid charting language",
+    "categories": [
+     "Other"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "grammars",
+     "languages"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.19.0",
+     "node": ">=22.0.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 423,
+    "stratum": "S2",
+    "name": "deemp/purs-keybindings",
+    "class": "codeless",
+    "version": "0.0.6",
+    "timestamp": "2022-09-20T09:03:03.132938Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "PureScript keybindings for typed holes",
+    "description": "Insert or remove typed holes via keybindings",
+    "categories": [
+     "Keymaps"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "keybindings"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.68.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 429,
+    "stratum": "S2",
+    "name": "KylinIdeTeam/kylin-cpp-pack",
+    "class": "codeless",
+    "version": "0.3.0",
+    "timestamp": "2026-08-26T05:52:23.041810Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Extension Pack for C/C++",
+    "description": "C/C++ Extension Pack",
+    "categories": [
+     "Extension Packs"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [],
+    "extension_pack": [
+     "KylinIdeTeam.kylin-clangd",
+     "KylinIdeTeam.kylin-cmake-tools",
+     "KylinIdeTeam.cppdebug"
+    ],
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.65.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": true
+    }
+   },
+   {
+    "rank": 850,
+    "stratum": "S2",
+    "name": "uni-helper/uni-app-schemas-vscode",
+    "class": "codeless",
+    "version": "0.11.1",
+    "timestamp": "2026-12-16T08:51:37.147578Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "uni-app-schemas",
+    "description": "\u6821\u9a8c uni-app \u548c uni-app x \u4e2d\u7684 androidPrivacy.json\u3001pages.json \u548c manifest.json \u683c\u5f0f",
+    "categories": [
+     "Other"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "jsonValidation"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.40.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 929,
+    "stratum": "S2",
+    "name": "arcanepolaris/arcanedev",
+    "class": "codeless",
+    "version": "0.0.3",
+    "timestamp": "2025-09-13T13:25:58.818373Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Teamed with Kata",
+    "description": "Simple automation for everyday note taking and journaling",
+    "categories": [
+     "Extension Packs"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [],
+    "extension_pack": [
+     "atarity.kata",
+     "bierner.github-markdown-preview",
+     "tchayen.markdown-links",
+     "kortina.vscode-markdown-notes",
+     "mushan.vscode-paste-image",
+     "be5invis.theme-verdandi"
+    ],
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.23.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": true
+    }
+   },
+   {
+    "rank": 1489,
+    "stratum": "S3",
+    "name": "mubaidr/vuejs-extension-pack",
+    "class": "codeless",
+    "version": "1.2.1",
+    "timestamp": "2021-01-03T12:31:14.224014Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Vue.js Extension Pack",
+    "description": "Popular VS Code extensions for Vue.js development providing Syntax highlighting, Code format, Code snippets, IntelliSense, Linting support, npm & node tools.",
+    "categories": [
+     "Extension Packs"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [],
+    "extension_pack": [
+     "octref.vetur",
+     "xabikos.javascriptsnippets",
+     "esbenp.prettier-vscode",
+     "dbaeumer.vscode-eslint",
+     "tombonnike.vscode-status-bar-format-toggle"
+    ],
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.26.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": true
+    }
+   },
+   {
+    "rank": 2446,
+    "stratum": "S3",
+    "name": "antfu/theme-vitesse",
+    "class": "codeless",
+    "version": "1.0.1",
+    "timestamp": "2025-08-22T01:13:54.378555Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Vitesse Theme",
+    "description": "Vitesse theme for VS Code",
+    "categories": [
+     "Themes"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.43.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 3962,
+    "stratum": "S3",
+    "name": "dsrkafuu/vscode-theme-aofuji",
+    "class": "codeless",
+    "version": "2.0.0",
+    "timestamp": "2026-12-24T09:25:42.139010Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Aofuji Light Theme",
+    "description": "Two light themes with a warm white editor and blue or orange accents.",
+    "categories": [
+     "Themes"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.31.1"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 4983,
+    "stratum": "S3",
+    "name": "Priyaank/ether-theme",
+    "class": "codeless",
+    "version": "1.0.21",
+    "timestamp": "2026-07-10T12:20:47.866510Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Ether Themes",
+    "description": "Ether Themes \u2014 25 WCAG-validated dark color themes, 496 React/Next.js/TypeScript snippets, and bundled Astro, Vue, Svelte, MDX, Angular, Kotlin, AIDL, ProGuard & Dotenv syntax highlighting for VS Code and Cursor.",
+    "categories": [
+     "Themes",
+     "Snippets",
+     "Programming Languages"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "grammars",
+     "languages",
+     "snippets",
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "node": ">=20",
+     "pnpm": ">=10",
+     "vscode": "^1.85.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 7182,
+    "stratum": "S4",
+    "name": "salesforce/mule-dx-agentforce-extension-pack",
+    "class": "codeless",
+    "version": "1.0.1",
+    "timestamp": "2025-03-21T19:21:16.405848Z",
+    "target_platform": "darwin-arm64",
+    "pre_release": false,
+    "display_name": "MuleSoft for Agentforce Extension Pack",
+    "description": "This extension pack includes tools for designing, governing, and testing API specifications.",
+    "categories": [
+     "Extension Packs"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [],
+    "extension_pack": [
+     "salesforce.mule-dx-agentforce-api-component",
+     "salesforce.mule-dx-agentforce-dependencies",
+     "salesforce.mule-dx-agentforce-vscode"
+    ],
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.88.1"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": true
+    }
+   },
+   {
+    "rank": 8237,
+    "stratum": "S4",
+    "name": "baran-wang/vscode-theme-jetbrains-new-ui",
+    "class": "codeless",
+    "version": "1.7.2",
+    "timestamp": "2025-08-12T12:07:13.039433Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Int UI Theme",
+    "description": "\ud83c\udfa8 Experience JetBrains' modern UI design in Visual Studio Code",
+    "categories": [
+     "Themes"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "iconThemes",
+     "productIconThemes",
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.0.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 9671,
+    "stratum": "S4",
+    "name": "olegease/son-dark-eight",
+    "class": "codeless",
+    "version": "0.4.1",
+    "timestamp": "2026-09-03T16:04:38.863189Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Son Dark Eight",
+    "description": "cyan color based dark theme",
+    "categories": [
+     "Themes"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.64.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 10844,
+    "stratum": "S4",
+    "name": "explodingcamera/1am",
+    "class": "codeless",
+    "version": "0.2.0",
+    "timestamp": "2026-08-13T12:54:52.014253Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "1am",
+    "description": "",
+    "categories": [
+     "Themes"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.130.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   },
+   {
+    "rank": 11352,
+    "stratum": "S4",
+    "name": "dang-w/theme-amber-schematic",
+    "class": "codeless",
+    "version": "0.0.4",
+    "timestamp": "2025-12-07T16:49:10.494654Z",
+    "target_platform": "universal",
+    "pre_release": false,
+    "display_name": "Amber Schematic",
+    "description": "A warm dark theme inspired by Faulty Schematics - vintage amber tones with vibrant orange accents",
+    "categories": [
+     "Themes"
+    ],
+    "main": null,
+    "browser": null,
+    "activation_events": [],
+    "contributes_keys": [
+     "themes"
+    ],
+    "extension_pack": null,
+    "capabilities": null,
+    "engines": {
+     "vscode": "^1.5.0"
+    },
+    "result_flags": {
+     "code_bearing": false,
+     "web_only": false,
+     "invalid_declaration": false,
+     "extension_pack_only": false
+    }
+   }
+  ]
+ }
+}
